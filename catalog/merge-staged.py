@@ -25,7 +25,7 @@ HERE = Path(__file__).resolve().parent
 IMAGE_TYPES = {".jpg", ".jpeg", ".png", ".webp"}
 # The order of a published entry. prepare-images.py adds overlayAlpha and render after imageUrl.
 LEADING = ("id", "name", "world", "kind", "description")
-TRAILING = ("keywords", "cues", "examples")
+TRAILING = ("keywords", "places", "cues", "examples")
 
 
 def write_json(path, data):

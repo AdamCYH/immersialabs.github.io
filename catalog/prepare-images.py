@@ -335,7 +335,7 @@ def rendered_luminance(graded: Image.Image) -> float:
 
 SCENE_KEY_ORDER = (
     "id", "name", "world", "kind", "description", "imageUrl", "overlayAlpha", "render",
-    "keywords", "cues", "examples",
+    "keywords", "places", "cues", "examples",
 )
 
 

@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "version": 8,
+  "version": 9,
   "embeddingModel": null,
   "profiles": {
     "scrim-lerp-1": {
@@ -56,10 +56,17 @@
         "window",
         "windowsill"
       ],
+      "places": [
+        "windowpane",
+        "windowsill",
+        "pane"
+      ],
       "cues": [
+        "rain",
+        "raindrop",
         "downpour",
         "drizzle",
-        "traffic"
+        "rainy night"
       ],
       "examples": [
         "She stood at the window with the lights off, watching the rain run down the glass and the traffic smear red and white below.",
@@ -91,10 +98,18 @@
         "sandstorm",
         "wasteland"
       ],
+      "places": [
+        "desert",
+        "dune",
+        "sand dune",
+        "sandstorm"
+      ],
       "cues": [
         "camel",
-        "caravan",
-        "heat"
+        "mirage",
+        "oasis",
+        "scorching sun",
+        "sand"
       ],
       "examples": [
         "By noon the sand was too hot to touch. They walked the ridge of the dune with their heads down and the horizon shaking in the heat.",
@@ -129,14 +144,23 @@
         "swell",
         "wave"
       ],
+      "places": [
+        "stormy sea",
+        "rough sea",
+        "high seas",
+        "deck"
+      ],
       "cues": [
-        "hull",
+        "storm",
+        "gale",
+        "huge waves",
+        "shipwreck",
         "rigging",
-        "sailor"
+        "hull"
       ],
       "examples": [
         "The deck dropped away under him and came back up hard. Spray came over the rail in sheets and the mast groaned against the wind.",
-        "They lashed everything down that could be lashed and watched the next wave build, black and higher than the last."
+        "They lashed everything down on deck that could be lashed and watched the next wave build, black and higher than the last."
       ]
     },
     {
@@ -164,10 +188,17 @@
         "shutter",
         "study"
       ],
+      "places": [
+        "study",
+        "private study"
+      ],
       "cues": [
-        "letter",
+        "candle",
+        "quill",
+        "inkwell",
         "manuscript",
-        "pen"
+        "candlestick",
+        "sealing wax"
       ],
       "examples": [
         "He worked on by the light of one candle, the ledger open in front of him and the shutters closed against the street.",
@@ -200,10 +231,18 @@
         "snow",
         "village"
       ],
+      "places": [
+        "village",
+        "hamlet",
+        "snowbound village"
+      ],
       "cues": [
+        "snow",
+        "snowdrift",
         "blizzard",
-        "frost",
-        "sledge"
+        "sledge",
+        "sleigh",
+        "frost"
       ],
       "examples": [
         "The snow had come up to the sills overnight. Smoke went straight up from every chimney and the lane was a single set of tracks.",
@@ -235,10 +274,15 @@
         "mirror",
         "staircase"
       ],
+      "places": [
+        "ballroom",
+        "dance floor"
+      ],
       "cues": [
-        "gown",
-        "orchestra",
-        "waltz"
+        "chandelier",
+        "waltz",
+        "ball gown",
+        "minuet"
       ],
       "examples": [
         "The chandeliers were lit and the floor was full. She took his arm and they went in under the mirrors.",
@@ -271,10 +315,18 @@
         "rubble",
         "ruin"
       ],
+      "places": [
+        "ruined abbey",
+        "abbey ruins",
+        "ruined church",
+        "ruins"
+      ],
       "cues": [
-        "column",
-        "grave",
-        "stone"
+        "broken arch",
+        "ivy",
+        "crumbling wall",
+        "roofless nave",
+        "rubble"
       ],
       "examples": [
         "They climbed through the broken arch into what had been the nave. Ivy had the walls, and the sky was where the roof should be.",
@@ -305,15 +357,22 @@
         "railway",
         "train"
       ],
+      "places": [
+        "train",
+        "railway carriage",
+        "compartment",
+        "steam train",
+        "carriage"
+      ],
       "cues": [
-        "rail",
-        "seat",
-        "whistle",
-        "window"
+        "locomotive",
+        "steam whistle",
+        "luggage rack",
+        "ticket inspector"
       ],
       "examples": [
         "The carriage swayed and the fields went past the window, green and then gold. He set his case on the rack and sat down.",
-        "She wiped the glass with her glove and watched the countryside slide by, the brass fittings rattling with every joint in the rail."
+        "She wiped the carriage window with her glove and watched the countryside slide by, the brass fittings rattling with every joint in the rail."
       ]
     },
     {
@@ -341,15 +400,24 @@
         "spear",
         "trench"
       ],
+      "places": [
+        "battlefield",
+        "battleground",
+        "war camp",
+        "front line"
+      ],
       "cues": [
-        "army",
         "cannon",
-        "corpse",
-        "soldier"
+        "cannonball",
+        "war banner",
+        "cavalry",
+        "musket",
+        "bayonet",
+        "battle lines"
       ],
       "examples": [
-        "At first light the field was grey and quiet. Smoke drifted low over the grass and the banners on the far ridge did not move.",
-        "They stood in their lines with the spears up, waiting. Somewhere ahead a horse screamed and then stopped."
+        "At first light the field was grey and quiet. Smoke drifted low over the grass and the war banners on the far ridge did not move.",
+        "They stood in their battle lines with the spears up, waiting. Somewhere ahead a horse screamed and then stopped."
       ]
     },
     {
@@ -378,10 +446,16 @@
         "quay",
         "wharf"
       ],
+      "places": [
+        "port",
+        "wharf",
+        "quay"
+      ],
       "cues": [
-        "cargo",
-        "fisherman",
-        "schooner"
+        "schooner",
+        "palm tree",
+        "cargo ship",
+        "gangway"
       ],
       "examples": [
         "The quay was loud with heat and men and crates. Ships rode at anchor beyond the palms, their sails furled.",
@@ -413,10 +487,15 @@
         "stem",
         "thicket"
       ],
+      "places": [
+        "bamboo grove",
+        "bamboo forest",
+        "bamboo"
+      ],
       "cues": [
-        "cane",
-        "rustle",
-        "stalk"
+        "bamboo stalk",
+        "bamboo leaves",
+        "bamboo shoots"
       ],
       "examples": [
         "The path went in between the bamboo and the mist closed behind them. The stems creaked overhead in a wind they could not feel.",
@@ -447,10 +526,18 @@
         "leaf",
         "wood"
       ],
+      "places": [
+        "forest",
+        "woods",
+        "woodland",
+        "birch wood"
+      ],
       "cues": [
-        "bark",
-        "trunk",
-        "undergrowth"
+        "birch",
+        "fallen leaves",
+        "autumn leaves",
+        "undergrowth",
+        "canopy"
       ],
       "examples": [
         "The birches were white against the gold, and the leaves came down whenever the wind moved. They walked without talking.",
@@ -481,10 +568,17 @@
         "root",
         "swamp"
       ],
+      "places": [
+        "swamp",
+        "mangrove",
+        "marsh",
+        "bayou",
+        "wetland"
+      ],
       "cues": [
-        "insect",
         "mosquito",
-        "tide"
+        "tangled roots",
+        "mudflat"
       ],
       "examples": [
         "The boat pushed in among the mangrove roots. The water was brown and still and the insects started as the light went.",
@@ -515,10 +609,16 @@
         "ravine",
         "sandstone"
       ],
+      "places": [
+        "canyon",
+        "gorge",
+        "ravine",
+        "mesa"
+      ],
       "cues": [
         "butte",
-        "dust",
-        "rim"
+        "sandstone",
+        "red rock"
       ],
       "examples": [
         "The canyon walls went up on either side, red and striped, and the river was a thread far below.",
@@ -550,10 +650,16 @@
         "stalactite",
         "underground"
       ],
+      "places": [
+        "cave",
+        "cavern",
+        "underground lake"
+      ],
       "cues": [
-        "echo",
+        "stalactite",
         "stalagmite",
-        "torch"
+        "dripping water",
+        "limestone"
       ],
       "examples": [
         "The torch showed a chamber so large the roof was lost. Still water lay across the floor, holding the stalactites upside down.",
@@ -586,15 +692,21 @@
         "sulphur",
         "volcano"
       ],
+      "places": [
+        "volcano",
+        "crater",
+        "lava field",
+        "badlands"
+      ],
       "cues": [
-        "basalt",
-        "crust",
-        "smoke",
-        "steam",
-        "vent"
+        "lava",
+        "volcanic ash",
+        "sulphur",
+        "eruption",
+        "basalt"
       ],
       "examples": [
-        "The ground was black rock and yellow crust, and steam came up out of cracks in it. Nothing grew anywhere.",
+        "The ground was black lava rock and yellow crust, and steam came up out of cracks in it. Nothing grew anywhere.",
         "They picked their way across the lava field. The air stank of sulphur and the heat came up through their boots."
       ]
     },
@@ -620,14 +732,19 @@
         "ice",
         "tundra"
       ],
+      "places": [
+        "tundra",
+        "arctic",
+        "permafrost"
+      ],
       "cues": [
-        "frost",
-        "night sky",
-        "polar",
-        "snow"
+        "aurora",
+        "northern lights",
+        "reindeer",
+        "polar night"
       ],
       "examples": [
-        "The green light moved across the whole sky and the frozen plain ran out under it to the horizon, silent.",
+        "The green light of the aurora moved across the whole sky and the frozen plain ran out under it to the horizon, silent.",
         "She lay on her back on the snow and watched the aurora ripple and fold. There was no sound at all."
       ]
     },
@@ -656,10 +773,18 @@
         "moorland",
         "peat"
       ],
+      "places": [
+        "moor",
+        "moorland",
+        "highlands",
+        "heath"
+      ],
       "cues": [
+        "heather",
+        "peat",
         "bracken",
         "gorse",
-        "sheep"
+        "bog"
       ],
       "examples": [
         "The fog had the moor. Drystone walls appeared and vanished as they walked, and the heather was wet to the knee.",
@@ -690,10 +815,17 @@
         "vine",
         "waterfall"
       ],
+      "places": [
+        "jungle",
+        "rainforest",
+        "waterfall"
+      ],
       "cues": [
+        "vine",
         "cascade",
-        "humidity",
-        "spray"
+        "parrot",
+        "liana",
+        "plunge pool"
       ],
       "examples": [
         "The waterfall came down into the pool with a noise that filled the whole basin. Spray hung in the air and the vines dripped.",
@@ -725,9 +857,17 @@
         "terrace",
         "valley"
       ],
+      "places": [
+        "olive grove",
+        "olive orchard",
+        "olive terraces",
+        "grove"
+      ],
       "cues": [
-        "shade",
-        "stone wall"
+        "olive tree",
+        "olives",
+        "cicada",
+        "olive press"
       ],
       "examples": [
         "The olives were silver in the heat and the cicadas never stopped. She sat on the terrace wall and looked down into the valley.",
@@ -759,10 +899,16 @@
         "shore",
         "thaw"
       ],
+      "places": [
+        "frozen lake",
+        "lake",
+        "ice sheet"
+      ],
       "cues": [
-        "skate",
-        "snow",
-        "surface"
+        "ice",
+        "thin ice",
+        "skates",
+        "ice fishing"
       ],
       "examples": [
         "The lake was frozen right across, and the bare trees stood around it. The ice creaked under her boots.",
@@ -793,10 +939,17 @@
         "monolith",
         "stone"
       ],
+      "places": [
+        "stone circle",
+        "standing stones",
+        "henge"
+      ],
       "cues": [
+        "monolith",
         "megalith",
-        "moss",
-        "ring"
+        "druid",
+        "solstice",
+        "lichen"
       ],
       "examples": [
         "The stones stood in their ring on the open grass, leaning, crusted with lichen. Light came up behind them.",
@@ -828,10 +981,17 @@
         "path",
         "turf"
       ],
+      "places": [
+        "cliff path",
+        "clifftop",
+        "coastal path",
+        "cliff",
+        "headland"
+      ],
       "cues": [
-        "ledge",
         "seabird",
-        "wind"
+        "puffin",
+        "sheer drop"
       ],
       "examples": [
         "The path ran along the top of the cliff with the sea a long way below. Gulls wheeled under them, crying.",
@@ -864,10 +1024,17 @@
         "quay",
         "village"
       ],
+      "places": [
+        "fishing village",
+        "harbour",
+        "quay",
+        "jetty"
+      ],
       "cues": [
-        "fisherman",
-        "gull",
-        "trawler"
+        "fishing boat",
+        "trawler",
+        "fishing net",
+        "fisherman"
       ],
       "examples": [
         "The boats were in and the nets were drying on the quay. Painted houses climbed the hill behind the harbour.",
@@ -898,10 +1065,14 @@
         "lighthouse",
         "rock"
       ],
+      "places": [
+        "lighthouse",
+        "headland"
+      ],
       "cues": [
-        "keeper",
-        "lamp",
-        "lantern"
+        "lighthouse keeper",
+        "foghorn",
+        "beam of light"
       ],
       "examples": [
         "The lighthouse stood white on the headland with the sea heaving below it. Its beam went out through the rain.",
@@ -932,11 +1103,18 @@
         "meadow",
         "wheat"
       ],
+      "places": [
+        "wheat field",
+        "cornfield",
+        "farm",
+        "farmland"
+      ],
       "cues": [
-        "field",
+        "wheat",
+        "harvest",
         "scythe",
         "sheaf",
-        "stubble"
+        "haystack"
       ],
       "examples": [
         "The wheat moved in the wind all the way to the barn, ripe and gold and not yet cut.",
@@ -968,10 +1146,16 @@
         "vine",
         "vineyard"
       ],
+      "places": [
+        "vineyard",
+        "winery"
+      ],
       "cues": [
-        "barrel",
-        "row",
-        "vintage"
+        "grapevine",
+        "grapes",
+        "grape harvest",
+        "wine barrel",
+        "wine press"
       ],
       "examples": [
         "The vines had turned red and gold on the slope and the grapes were in. Mist lay in the valley below.",
@@ -1002,10 +1186,17 @@
         "courtyard",
         "monastery"
       ],
+      "places": [
+        "monastery",
+        "cloister",
+        "abbey",
+        "priory"
+      ],
       "cues": [
-        "bell",
         "monk",
-        "prayer"
+        "friar",
+        "vespers",
+        "matins"
       ],
       "examples": [
         "The cloister enclosed a square of plain garden. Their footsteps were the only sound under the arcade.",
@@ -1036,10 +1227,16 @@
         "orchard",
         "petal"
       ],
+      "places": [
+        "orchard",
+        "fruit orchard"
+      ],
       "cues": [
-        "apple",
-        "bee",
-        "bough"
+        "blossom",
+        "apple blossom",
+        "pear blossom",
+        "fruit tree",
+        "petals"
       ],
       "examples": [
         "The orchard was in full blossom and petals came down in the wind onto the long grass between the trunks.",
@@ -1070,16 +1267,22 @@
         "pasture",
         "upland"
       ],
-      "cues": [
+      "places": [
+        "shepherd's hut",
+        "hut",
         "bothy",
-        "fire",
-        "flock",
+        "pasture"
+      ],
+      "cues": [
+        "shepherd",
         "sheep",
-        "shepherd"
+        "flock",
+        "sheepdog",
+        "lambing"
       ],
       "examples": [
         "The hut was low and made of drystone, and the smoke from its peat fire was pulled flat by the wind.",
-        "He ducked in through the door out of the weather. Inside, the fire and a bench and nothing else."
+        "He ducked in through the door of the hut out of the weather. Inside, the fire and a bench and nothing else."
       ]
     },
     {
@@ -1105,10 +1308,18 @@
         "headstone",
         "yew"
       ],
+      "places": [
+        "churchyard",
+        "cemetery",
+        "graveyard"
+      ],
       "cues": [
-        "epitaph",
+        "grave",
+        "headstone",
         "gravestone",
-        "tomb"
+        "tombstone",
+        "epitaph",
+        "yew"
       ],
       "examples": [
         "The headstones leaned under the yews and the mist was settling between them. It was nearly dark.",
@@ -1140,10 +1351,15 @@
         "square",
         "stall"
       ],
+      "places": [
+        "market square",
+        "marketplace",
+        "market",
+        "square"
+      ],
       "cues": [
-        "merchant",
-        "pillory",
-        "trader"
+        "market stall",
+        "pillory"
       ],
       "examples": [
         "The square was full of stalls and shouting. Awnings flapped and livestock pushed through the crowd over the cobbles.",
@@ -1174,10 +1390,15 @@
         "lane",
         "passage"
       ],
+      "places": [
+        "alley",
+        "alleyway",
+        "narrow alley",
+        "side street"
+      ],
       "cues": [
-        "bin",
-        "gutter",
-        "puddle"
+        "gas lamp",
+        "gutter"
       ],
       "examples": [
         "The alley was wet and narrow between high walls, and the one lamp threw his shadow far ahead of him.",
@@ -1206,11 +1427,16 @@
         "skyline",
         "tile"
       ],
+      "places": [
+        "rooftops",
+        "rooftop",
+        "roof"
+      ],
       "cues": [
-        "aerial",
-        "parapet",
-        "roof",
-        "slate"
+        "chimney",
+        "chimney pots",
+        "roof tiles",
+        "parapet"
       ],
       "examples": [
         "From the roof the city was a sea of tiles and chimneys with smoke going straight up into the dusk.",
@@ -1241,11 +1467,18 @@
         "station",
         "terminus"
       ],
+      "places": [
+        "railway station",
+        "train station",
+        "station",
+        "concourse",
+        "terminus",
+        "platform"
+      ],
       "cues": [
-        "announcement",
-        "ticket",
         "timetable",
-        "train"
+        "departure board",
+        "ticket office"
       ],
       "examples": [
         "The station roared with steam and echo. Departure boards clattered and the clock hung high above the crowd.",
@@ -1275,16 +1508,22 @@
         "shaft",
         "workshop"
       ],
+      "places": [
+        "textile mill",
+        "cotton mill",
+        "mill",
+        "factory",
+        "factory floor"
+      ],
       "cues": [
-        "cotton",
-        "machine",
-        "machinery",
+        "loom",
         "spindle",
-        "weaver"
+        "weaver",
+        "cotton"
       ],
       "examples": [
         "The looms clattered the whole length of the mill floor. Lint hung in the light and nobody could hear anybody.",
-        "He walked between the machines with the belts whipping overhead and the noise a solid thing."
+        "He walked between the looms with the belts whipping overhead and the noise a solid thing."
       ]
     },
     {
@@ -1312,10 +1551,17 @@
         "warehouse",
         "wharf"
       ],
+      "places": [
+        "warehouse",
+        "dock",
+        "dockside",
+        "dockyard",
+        "wharf"
+      ],
       "cues": [
-        "cargo",
+        "crane",
         "stevedore",
-        "timber"
+        "cargo"
       ],
       "examples": [
         "The warehouses stood along the black water in the fog. Cranes were shapes overhead and the wharf was wet.",
@@ -1346,10 +1592,17 @@
         "tunnel",
         "underground"
       ],
+      "places": [
+        "metro",
+        "subway",
+        "underground",
+        "metro station",
+        "station",
+        "platform"
+      ],
       "cues": [
-        "carriage",
-        "escalator",
-        "turnstile"
+        "turnstile",
+        "last train"
       ],
       "examples": [
         "The platform was empty at that hour. Tiled walls, fluorescent light, and warm air pushed ahead of a train that had not come.",
@@ -1381,10 +1634,17 @@
         "souk",
         "stall"
       ],
+      "places": [
+        "bazaar",
+        "souk",
+        "covered market",
+        "grand bazaar",
+        "market"
+      ],
       "cues": [
-        "merchant",
-        "spice",
-        "trader"
+        "spices",
+        "spice stall",
+        "carpet seller"
       ],
       "examples": [
         "Lanterns hung under the vault of the bazaar and carpets were piled everywhere. Spice sacks stood open in the aisles.",
@@ -1415,14 +1675,18 @@
         "washing",
         "yard"
       ],
+      "places": [
+        "tenement",
+        "tenement yard",
+        "slum"
+      ],
       "cues": [
         "clothesline",
-        "stair",
-        "window"
+        "washing line"
       ],
       "examples": [
         "Washing was strung across the courtyard between the tenements and only a square of sky showed above.",
-        "She came out into the yard with the buildings going up on all sides and somebody's radio playing above."
+        "She came out into the tenement yard with the buildings going up on all sides and somebody's radio playing above."
       ]
     },
     {
@@ -1449,9 +1713,15 @@
         "neon",
         "restaurant"
       ],
+      "places": [
+        "diner",
+        "roadside diner",
+        "truck stop"
+      ],
       "cues": [
-        "coffee",
-        "menu",
+        "booth",
+        "milkshake",
+        "pancakes",
         "waitress"
       ],
       "examples": [
@@ -1486,9 +1756,17 @@
         "pew",
         "transept"
       ],
+      "places": [
+        "cathedral",
+        "church",
+        "nave",
+        "chapel"
+      ],
       "cues": [
+        "pew",
+        "altar",
+        "stained glass",
         "choir",
-        "organ",
         "sermon"
       ],
       "examples": [
@@ -1519,10 +1797,15 @@
         "dock",
         "gallery"
       ],
+      "places": [
+        "courtroom",
+        "law court",
+        "witness box"
+      ],
       "cues": [
-        "defendant",
         "judge",
         "jury",
+        "defendant",
         "trial",
         "verdict",
         "witness"
@@ -1555,10 +1838,16 @@
         "nurse",
         "ward"
       ],
+      "places": [
+        "hospital ward",
+        "ward",
+        "infirmary",
+        "hospital"
+      ],
       "cues": [
-        "bed",
-        "bedside",
-        "patient"
+        "hospital bed",
+        "patient",
+        "drip"
       ],
       "examples": [
         "One lamp burned at the nurse's desk and the rest of the ward was in shadow, a row of iron beds breathing.",
@@ -1589,11 +1878,18 @@
         "theater",
         "theatre"
       ],
+      "places": [
+        "theatre",
+        "theater",
+        "auditorium",
+        "playhouse"
+      ],
       "cues": [
-        "applause",
+        "stage",
+        "footlights",
+        "curtain call",
         "rehearsal",
-        "row",
-        "seat"
+        "backstage"
       ],
       "examples": [
         "The theatre was empty, the house lights low and the red seats folded. The safety curtain was down.",
@@ -1623,14 +1919,20 @@
         "kitchen",
         "pantry"
       ],
+      "places": [
+        "farmhouse",
+        "farmhouse kitchen",
+        "kitchen",
+        "hearth",
+        "pantry"
+      ],
       "cues": [
-        "bread",
-        "range",
-        "stove",
-        "table"
+        "bread oven",
+        "butter churn",
+        "stew pot"
       ],
       "examples": [
-        "The fire was in the range and the table was scrubbed. Things hung from the beams to dry over the flagstones.",
+        "The fire was in the kitchen range and the table was scrubbed. Things hung from the beams to dry over the flagstones.",
         "She came into the farmhouse kitchen out of the cold and put her hands to the hearth."
       ]
     },
@@ -1656,11 +1958,15 @@
         "loft",
         "rafter"
       ],
+      "places": [
+        "attic",
+        "loft",
+        "garret"
+      ],
       "cues": [
-        "box",
-        "crate",
-        "dust",
-        "trunk"
+        "rafters",
+        "old trunk",
+        "cobwebs"
       ],
       "examples": [
         "The attic was bare rafters and dust, trunks and sheeted furniture and one small window thick with grime.",
@@ -1691,11 +1997,15 @@
         "palace",
         "throne"
       ],
+      "places": [
+        "throne room",
+        "throne",
+        "royal court"
+      ],
       "cues": [
-        "audience",
         "crown",
-        "king",
-        "queen"
+        "sceptre",
+        "courtier"
       ],
       "examples": [
         "Banners hung the length of the hall and the throne stood on its dais at the far end. The floor was made for approaching.",
@@ -1726,10 +2036,17 @@
         "jail",
         "prison"
       ],
+      "places": [
+        "prison",
+        "prison cell",
+        "jail",
+        "gaol",
+        "cell"
+      ],
       "cues": [
-        "bars",
-        "bunk",
+        "prisoner",
         "inmate",
+        "iron bars",
         "warder"
       ],
       "examples": [
@@ -1760,13 +2077,18 @@
         "specimen",
         "workshop"
       ],
+      "places": [
+        "laboratory",
+        "lab"
+      ],
       "cues": [
-        "apparatus",
-        "burner",
-        "experiment",
+        "microscope",
+        "test tube",
         "flask",
-        "jar",
-        "microscope"
+        "experiment",
+        "specimen",
+        "bunsen burner",
+        "apparatus"
       ],
       "examples": [
         "Brass instruments and glassware crowded the laboratory bench. Specimen jars lined the shelves in the gaslight.",
@@ -1797,10 +2119,17 @@
         "palm",
         "pane"
       ],
+      "places": [
+        "glasshouse",
+        "greenhouse",
+        "conservatory",
+        "hothouse"
+      ],
       "cues": [
-        "humidity",
+        "fern",
         "orchid",
-        "plant"
+        "potted palm",
+        "tropical plants"
       ],
       "examples": [
         "The glasshouse was thick with palms and ferns. Condensation ran down the panes and the iron ribs dripped.",
@@ -1830,10 +2159,18 @@
         "tower",
         "workroom"
       ],
+      "places": [
+        "workroom",
+        "wizard's tower",
+        "sanctum"
+      ],
       "cues": [
+        "spellbook",
         "grimoire",
-        "scroll",
-        "spell"
+        "orrery",
+        "potion",
+        "sigil",
+        "alembic"
       ],
       "examples": [
         "The tower room was crowded with an orrery, chalked sigils on the floor and jars of things best not looked at.",
@@ -1863,10 +2200,15 @@
         "torch",
         "vault"
       ],
+      "places": [
+        "dungeon",
+        "crypt",
+        "catacombs",
+        "underground passage"
+      ],
       "cues": [
-        "chain",
-        "flagstone",
-        "guard"
+        "iron door",
+        "shackles"
       ],
       "examples": [
         "The corridor was low and damp and the torches were too far apart. Iron doors ran along one side.",
@@ -1896,10 +2238,17 @@
         "deck",
         "gondola"
       ],
+      "places": [
+        "airship",
+        "dirigible",
+        "zeppelin",
+        "gondola"
+      ],
       "cues": [
         "propeller",
-        "rail",
-        "rope"
+        "aviator",
+        "ballast",
+        "mooring mast"
       ],
       "examples": [
         "The gondola hung above a floor of cloud. Brass fittings, a wide window, and the engines droning behind.",
@@ -1929,10 +2278,17 @@
         "sapling",
         "vine"
       ],
+      "places": [
+        "ruins",
+        "ruined city",
+        "abandoned city",
+        "overgrown ruins"
+      ],
       "cues": [
         "creeper",
-        "moss",
-        "stone"
+        "collapsed building",
+        "sapling",
+        "vine"
       ],
       "examples": [
         "Trees had come up through the tarmac and vines covered the facades. The street was silent.",
@@ -1963,10 +2319,16 @@
         "tokyo",
         "vending"
       ],
+      "places": [
+        "backstreet",
+        "back alley",
+        "alley"
+      ],
       "cues": [
-        "bar",
-        "noodle",
-        "sign"
+        "vending machine",
+        "red lantern",
+        "power lines",
+        "neon sign"
       ],
       "examples": [
         "The backstreet was narrow after midnight, izakaya lanterns lit and a vending machine throwing colour on the wet.",
@@ -1998,10 +2360,16 @@
         "shop",
         "store"
       ],
+      "places": [
+        "convenience store",
+        "konbini",
+        "corner shop"
+      ],
       "cues": [
-        "clerk",
-        "register",
-        "till"
+        "cash register",
+        "onigiri",
+        "fluorescent light",
+        "magazine rack"
       ],
       "examples": [
         "The convenience store was lit white on a dark street. He went in for a coffee and stood at the counter reading a magazine.",
@@ -2032,10 +2400,16 @@
         "rice",
         "train"
       ],
-      "cues": [
-        "seat",
+      "places": [
+        "bullet train",
         "shinkansen",
-        "window"
+        "train"
+      ],
+      "cues": [
+        "train window",
+        "ekiben",
+        "station bento",
+        "paddy"
       ],
       "examples": [
         "The train crossed the flooded rice fields at speed and the landscape smeared past the window.",
@@ -2066,10 +2440,17 @@
         "futon",
         "tatami"
       ],
+      "places": [
+        "apartment",
+        "studio apartment",
+        "one-room apartment",
+        "flat"
+      ],
       "cues": [
-        "bed",
+        "futon",
         "kitchenette",
-        "room"
+        "low table",
+        "unit bath"
       ],
       "examples": [
         "The apartment was one room with the futon folded away and a low table. The sliding door gave onto a small balcony.",
@@ -2100,14 +2481,20 @@
         "shopping",
         "shutter"
       ],
+      "places": [
+        "shopping street",
+        "shopping arcade",
+        "shotengai"
+      ],
       "cues": [
         "shopfront",
-        "stall",
-        "storefront"
+        "storefront",
+        "rolling shutters",
+        "shoppers"
       ],
       "examples": [
         "Half the shutters were down in the covered shopping street. Banners and lanterns hung under the roof.",
-        "He walked the arcade past the closed shops with the lanterns swinging above and his footsteps echoing."
+        "He walked the shopping arcade past the closed shops with the lanterns swinging above and his footsteps echoing."
       ]
     },
     {
@@ -2134,10 +2521,17 @@
         "highrise",
         "tower"
       ],
+      "places": [
+        "high-rise",
+        "highrise",
+        "tower block",
+        "hong kong",
+        "skyscraper"
+      ],
       "cues": [
-        "lift",
-        "neon",
-        "window"
+        "air conditioner",
+        "drying poles",
+        "neon"
       ],
       "examples": [
         "The towers went up forty floors on either side with air-conditioners and drying poles stacked all the way.",
@@ -2167,10 +2561,17 @@
         "tower",
         "waterfront"
       ],
+      "places": [
+        "riverfront",
+        "bund",
+        "embankment",
+        "waterfront"
+      ],
       "cues": [
         "barge",
-        "bund",
-        "skyline"
+        "huangpu",
+        "river cruise",
+        "promenade"
       ],
       "examples": [
         "The glass towers were lit across the river and the old stone stood heavy behind them on the waterfront.",
@@ -2201,10 +2602,16 @@
         "terrace",
         "washing"
       ],
+      "places": [
+        "lane",
+        "longtang",
+        "lane house",
+        "shikumen"
+      ],
       "cues": [
-        "laundry",
-        "shikumen",
-        "stair"
+        "stone gate",
+        "chamber pot",
+        "wooden staircase"
       ],
       "examples": [
         "The lane ran between brick terraces with bamboo poles of washing overhead and a shared tap against the wall.",
@@ -2236,10 +2643,16 @@
         "hutong",
         "lane"
       ],
+      "places": [
+        "hutong",
+        "hutong alley"
+      ],
       "cues": [
         "coal",
-        "gate",
-        "stove"
+        "coal stove",
+        "grey brick",
+        "bicycle",
+        "red gate"
       ],
       "examples": [
         "The alley was grey brick and single-storey courtyard houses, bicycles frozen in place and coal smoke in the cold.",
@@ -2268,10 +2681,16 @@
         "rooftop",
         "tank"
       ],
+      "places": [
+        "rooftop room",
+        "rooftop",
+        "roof"
+      ],
       "cues": [
-        "laundry",
-        "neon",
-        "stair"
+        "water tank",
+        "plastic chairs",
+        "clay jars",
+        "city lights"
       ],
       "examples": [
         "The rooftop was water tanks and dishes underfoot and apartment blocks stacked away into the night.",
@@ -2302,12 +2721,19 @@
         "sink",
         "worktop"
       ],
+      "places": [
+        "kitchen",
+        "kitchen counter",
+        "worktop"
+      ],
       "cues": [
-        "cooking",
         "fridge",
+        "refrigerator",
         "kettle",
-        "pan",
-        "stove"
+        "frying pan",
+        "cooking",
+        "chopping board",
+        "rice cooker"
       ],
       "examples": [
         "The kitchen was clean and the light was early. A mug stood on the counter and nothing had started yet.",
@@ -2336,13 +2762,20 @@
         "curtain",
         "wardrobe"
       ],
+      "places": [
+        "bedroom"
+      ],
       "cues": [
         "bed",
-        "blanket",
-        "duvet",
-        "mattress",
         "pillow",
-        "sheet"
+        "duvet",
+        "quilt",
+        "blanket",
+        "mattress",
+        "bedside table",
+        "alarm clock",
+        "pyjamas",
+        "wardrobe"
       ],
       "examples": [
         "Light came through the half-drawn curtains onto the unmade bed. Clothes lay over the chair.",
@@ -2372,11 +2805,17 @@
         "sofa",
         "television"
       ],
-      "cues": [
-        "armchair",
+      "places": [
         "living room",
-        "rug",
-        "settee"
+        "sitting room"
+      ],
+      "cues": [
+        "sofa",
+        "couch",
+        "television",
+        "remote control",
+        "armchair",
+        "coffee table"
       ],
       "examples": [
         "The living room was dark except for the screen. The cushions were dented and the rest of the house was asleep.",
@@ -2405,10 +2844,14 @@
         "railing",
         "terrace"
       ],
+      "places": [
+        "balcony"
+      ],
       "cues": [
-        "cigarette",
-        "rail",
-        "view"
+        "railing",
+        "city view",
+        "potted plants",
+        "drying rack"
       ],
       "examples": [
         "The balcony was small, a chair and a railing, and the city was lit below with the traffic a long way down.",
@@ -2440,11 +2883,19 @@
         "counter",
         "terrace"
       ],
+      "places": [
+        "café",
+        "cafe",
+        "coffee shop",
+        "coffee house",
+        "coffeehouse"
+      ],
       "cues": [
-        "cup",
+        "coffee",
         "espresso",
-        "table",
-        "waitress"
+        "latte",
+        "cappuccino",
+        "barista"
       ],
       "examples": [
         "The café was half full on a weekday afternoon, cups and laptops on the tables and low talk under the music.",
@@ -2478,11 +2929,18 @@
         "supermarket",
         "trolley"
       ],
+      "places": [
+        "supermarket",
+        "grocery store",
+        "grocery"
+      ],
       "cues": [
-        "basket",
-        "cart",
+        "shopping trolley",
+        "shopping cart",
+        "checkout",
         "cashier",
-        "groceries"
+        "groceries",
+        "trolley"
       ],
       "examples": [
         "The supermarket aisle was bright and empty under the fluorescent light, the shelves full and the shop all but closed.",
@@ -2512,11 +2970,19 @@
         "street",
         "suburb"
       ],
+      "places": [
+        "suburb",
+        "suburbs",
+        "suburban street",
+        "cul-de-sac"
+      ],
       "cues": [
-        "fence",
-        "garden",
-        "gate",
-        "porch"
+        "driveway",
+        "front lawn",
+        "picket fence",
+        "mailbox",
+        "porch",
+        "lawn"
       ],
       "examples": [
         "The street was quiet at dusk, lawns and parked cars, and lights were coming on behind the curtains.",
@@ -2544,11 +3010,15 @@
         "hotel",
         "motel"
       ],
+      "places": [
+        "motel",
+        "roadside motel",
+        "motor inn"
+      ],
       "cues": [
-        "bed",
         "bedspread",
-        "room",
-        "vacancy"
+        "vacancy sign",
+        "ice machine"
       ],
       "examples": [
         "The motel room had two beds and a sign glowing through the thin curtains and nothing personal in it.",
@@ -2579,11 +3049,19 @@
         "motorway",
         "road"
       ],
+      "places": [
+        "highway",
+        "motorway",
+        "freeway",
+        "expressway"
+      ],
       "cues": [
-        "car",
-        "driving",
-        "truck",
-        "wheel"
+        "dashboard",
+        "headlights",
+        "steering wheel",
+        "windscreen",
+        "windshield",
+        "driving"
       ],
       "examples": [
         "The road went ahead over the dashboard as far as the headlights reached and then it was black.",
@@ -2615,17 +3093,24 @@
         "gate",
         "terminal"
       ],
+      "places": [
+        "airport",
+        "departure gate",
+        "boarding gate",
+        "departure lounge",
+        "terminal"
+      ],
       "cues": [
         "boarding",
-        "flight",
-        "luggage",
+        "boarding pass",
         "passport",
-        "plane",
-        "suitcase"
+        "flight",
+        "check-in",
+        "security check"
       ],
       "examples": [
         "The departure gate was rows of empty seats late in the evening with the dark apron beyond the glass.",
-        "She sat at the gate with her bag between her feet and watched a plane taxi past the window."
+        "She sat at the departure gate with her bag between her feet and watched a plane taxi past the window."
       ]
     },
     {
@@ -2651,15 +3136,22 @@
         "office",
         "workplace"
       ],
+      "places": [
+        "office",
+        "open-plan office",
+        "cubicle",
+        "workplace"
+      ],
       "cues": [
-        "computer",
-        "keyboard",
-        "meeting",
-        "overtime"
+        "colleague",
+        "overtime",
+        "photocopier",
+        "office desk",
+        "spreadsheet"
       ],
       "examples": [
         "The office was empty after hours, monitors asleep and one desk lamp still burning.",
-        "He stayed at his desk long after the others had gone, the open-plan floor dark around him."
+        "He stayed at his desk in the office long after the others had gone, the open-plan floor dark around him."
       ]
     },
     {
@@ -2685,11 +3177,17 @@
         "recorder",
         "station"
       ],
+      "places": [
+        "interrogation room",
+        "interview room"
+      ],
       "cues": [
-        "detective",
         "interrogation",
         "suspect",
-        "tape"
+        "confession",
+        "one-way mirror",
+        "tape recorder",
+        "recorder"
       ],
       "examples": [
         "The interview room was bare, the table bolted down, a recorder and two chairs facing each other.",
@@ -2721,10 +3219,18 @@
         "hospital",
         "ward"
       ],
+      "places": [
+        "hospital",
+        "hospital corridor",
+        "clinic",
+        "emergency room",
+        "ward"
+      ],
       "cues": [
         "doctor",
+        "nurse",
         "gurney",
-        "nurse"
+        "stretcher"
       ],
       "examples": [
         "The hospital corridor ran on under the lights with vinyl underfoot and handrails along both walls.",
@@ -2754,12 +3260,17 @@
         "rack",
         "server"
       ],
-      "cues": [
-        "cable",
-        "computer",
+      "places": [
+        "server room",
         "data centre",
-        "fan",
-        "terminal"
+        "data center",
+        "datacenter",
+        "datacentre"
+      ],
+      "cues": [
+        "server rack",
+        "server",
+        "network cable"
       ],
       "examples": [
         "The server room was cold and full of racked machines behind glass, indicators blinking, the noise never stopping.",
@@ -2789,10 +3300,17 @@
         "hotel",
         "landing"
       ],
+      "places": [
+        "hotel",
+        "hotel corridor",
+        "hotel room",
+        "hotel lobby"
+      ],
       "cues": [
-        "door",
-        "lift",
-        "room"
+        "room key",
+        "room service",
+        "do not disturb",
+        "key card"
       ],
       "examples": [
         "The hotel corridor ran away under low light, identical doors and patterned carpet the whole length.",
@@ -2824,10 +3342,19 @@
         "shrine",
         "temple"
       ],
+      "places": [
+        "temple garden",
+        "zen garden",
+        "temple",
+        "moss garden",
+        "garden"
+      ],
       "cues": [
-        "bell",
-        "lantern",
-        "raked gravel"
+        "raked gravel",
+        "stone lantern",
+        "moss",
+        "temple bell",
+        "maple"
       ],
       "examples": [
         "The temple garden was moss and raked gravel under old maples. A stone basin dripped and nobody was about.",
@@ -2858,10 +3385,16 @@
         "shrine",
         "torii"
       ],
+      "places": [
+        "shrine",
+        "torii",
+        "shinto shrine",
+        "shrine path"
+      ],
       "cues": [
-        "pilgrim",
-        "step",
-        "vermilion"
+        "torii gate",
+        "fox statue",
+        "vermilion gates"
       ],
       "examples": [
         "The vermilion gates climbed through the cedars one after another until the tunnel of them closed overhead.",
@@ -2891,10 +3424,18 @@
         "screen",
         "tatami"
       ],
+      "places": [
+        "ryokan",
+        "japanese inn",
+        "tatami room"
+      ],
       "cues": [
-        "bed",
         "futon",
-        "room"
+        "yukata",
+        "tokonoma",
+        "shoji",
+        "tatami",
+        "low table"
       ],
       "examples": [
         "The tatami room had a low table and a scroll in the alcove, and the paper screens were slid open onto the garden.",
@@ -2926,10 +3467,19 @@
         "steam",
         "town"
       ],
+      "places": [
+        "hot spring",
+        "onsen",
+        "bathhouse",
+        "hot spring town",
+        "spa town",
+        "inn"
+      ],
       "cues": [
-        "bath",
-        "clog",
-        "yukata"
+        "yukata",
+        "wooden clogs",
+        "geta",
+        "open-air bath"
       ],
       "examples": [
         "Steam came off the river between the wooden inns and the hot spring town was deep in snow, lanterns lit.",
@@ -2961,10 +3511,20 @@
         "pond",
         "rockery"
       ],
+      "places": [
+        "classical garden",
+        "chinese garden",
+        "moon gate",
+        "moongate",
+        "pavilion",
+        "round gate",
+        "garden"
+      ],
       "cues": [
+        "koi",
         "carp",
-        "lattice",
-        "willow"
+        "rockery",
+        "lattice window"
       ],
       "examples": [
         "The garden was rockery and still water, and the moon gate framed the next courtyard like a picture.",
@@ -2994,10 +3554,16 @@
         "gate",
         "siheyuan"
       ],
+      "places": [
+        "siheyuan",
+        "courtyard house",
+        "courtyard"
+      ],
       "cues": [
-        "hall",
-        "screen",
-        "wing"
+        "spirit screen",
+        "pomegranate tree",
+        "goldfish bowl",
+        "grape trellis"
       ],
       "examples": [
         "The courtyard house had rooms on all four sides and a bare tree in the middle and red doors.",
@@ -3027,10 +3593,18 @@
         "rice",
         "terrace"
       ],
+      "places": [
+        "rice terraces",
+        "terraced fields",
+        "paddy field",
+        "rice paddy",
+        "paddy",
+        "terraces"
+      ],
       "cues": [
-        "farmer",
-        "irrigation",
-        "planting"
+        "rice planting",
+        "water buffalo",
+        "rice seedlings"
       ],
       "examples": [
         "The terraces stepped down the hillside at dawn, each one flooded and holding the sky.",
@@ -3061,9 +3635,16 @@
         "prayer",
         "temple"
       ],
+      "places": [
+        "cliff monastery",
+        "lamasery",
+        "monastery",
+        "temple"
+      ],
       "cues": [
-        "chant",
-        "ladder",
+        "prayer flags",
+        "prayer wheel",
+        "butter lamp",
         "monk"
       ],
       "examples": [
@@ -3095,10 +3676,16 @@
         "shopfront",
         "street"
       ],
+      "places": [
+        "monsoon",
+        "monsoon street",
+        "flooded street"
+      ],
       "cues": [
-        "awning",
-        "gutter",
-        "puddle"
+        "rickshaw",
+        "monsoon rain",
+        "chai stall",
+        "sari"
       ],
       "examples": [
         "The street was packed and the monsoon rain came down in sheets, shopfronts open to it and water running ankle-deep.",
@@ -3129,10 +3716,18 @@
         "step",
         "temple"
       ],
+      "places": [
+        "ghat",
+        "ghats",
+        "ganges",
+        "holy river"
+      ],
       "cues": [
-        "pilgrim",
-        "ritual",
-        "washing"
+        "cremation",
+        "funeral pyre",
+        "marigolds",
+        "sadhu",
+        "stone steps"
       ],
       "examples": [
         "The stone steps went down to the slow river at first light. Boats were moored and smoke rose off the water.",
@@ -3160,10 +3755,14 @@
         "stair",
         "stepwell"
       ],
+      "places": [
+        "stepwell",
+        "step well",
+        "cistern"
+      ],
       "cues": [
-        "descent",
-        "step",
-        "water"
+        "carved steps",
+        "sunken pool"
       ],
       "examples": [
         "The stepwell went down flight after flight of stone to dark water, the stairs crossing each other all the way.",
@@ -3194,10 +3793,16 @@
         "desert",
         "inn"
       ],
+      "places": [
+        "caravanserai",
+        "caravan inn"
+      ],
       "cues": [
-        "merchant",
-        "saddle",
-        "trader"
+        "caravan",
+        "saddlebags",
+        "camel train",
+        "silk road",
+        "camel"
       ],
       "examples": [
         "The caravanserai was walled against the desert. Camels knelt in the courtyard and fires burned under the arcade.",
@@ -3229,10 +3834,15 @@
         "pavilion",
         "sandstone"
       ],
+      "places": [
+        "palace courtyard",
+        "palace"
+      ],
       "cues": [
-        "fountain",
-        "guard",
-        "mosaic"
+        "maharaja",
+        "marble",
+        "reflecting pool",
+        "peacock"
       ],
       "examples": [
         "The palace courtyard was red sandstone and white marble with a channel of water running down the centre.",
@@ -3261,9 +3871,15 @@
         "grassland",
         "savanna"
       ],
+      "places": [
+        "savanna",
+        "savannah"
+      ],
       "cues": [
+        "acacia",
         "elephant",
-        "herd",
+        "zebra",
+        "giraffe",
         "lion"
       ],
       "examples": [
@@ -3295,10 +3911,16 @@
         "town",
         "wall"
       ],
+      "places": [
+        "mud-brick town",
+        "mudbrick",
+        "adobe"
+      ],
       "cues": [
-        "alley",
+        "mud brick",
         "date palm",
-        "roof"
+        "mud mosque",
+        "mud walls"
       ],
       "examples": [
         "The town was all mud brick, walls shaped by hand with timber beams sticking out, everything the colour of the ground.",
@@ -3329,9 +3951,15 @@
         "shore",
         "valley"
       ],
+      "places": [
+        "soda lake",
+        "salt lake",
+        "lake",
+        "escarpment"
+      ],
       "cues": [
-        "crust",
-        "salt",
+        "flamingo",
+        "salt crust",
         "soda"
       ],
       "examples": [
@@ -3363,10 +3991,15 @@
         "shutter",
         "square"
       ],
+      "places": [
+        "plaza",
+        "plaza mayor",
+        "colonial town"
+      ],
       "cues": [
-        "balcony",
-        "cathedral",
-        "fountain"
+        "siesta",
+        "bandstand",
+        "shoeshine"
       ],
       "examples": [
         "The plaza was dead in the afternoon heat, the arcades deep in shadow and every shutter closed.",
@@ -3396,13 +4029,19 @@
         "plateau",
         "track"
       ],
+      "places": [
+        "altiplano",
+        "andes"
+      ],
       "cues": [
         "llama",
+        "alpaca",
         "thin air",
-        "wind"
+        "poncho",
+        "condor"
       ],
       "examples": [
-        "The plain was high and treeless between the snow peaks, tough grass and a thin track going nowhere.",
+        "The altiplano was high and treeless between the snow peaks, tough grass and a thin track going nowhere.",
         "He walked the altiplano with the peaks white on either side and the air too thin to hurry."
       ]
     },
@@ -3431,14 +4070,20 @@
         "stilt",
         "town"
       ],
+      "places": [
+        "river town",
+        "stilt houses"
+      ],
       "cues": [
-        "ferry",
-        "jetty",
-        "market"
+        "riverboat",
+        "canoe",
+        "dugout",
+        "hammock",
+        "stilts"
       ],
       "examples": [
         "The houses stood on stilts along the brown river with boats tied beneath them and rain coming over the forest.",
-        "She sat on the porch above the water and watched the boats go up the river into the rain."
+        "She sat on the porch above the water and watched the riverboats go up the river into the rain."
       ]
     },
     {
@@ -3464,10 +4109,17 @@
         "tent",
         "yurt"
       ],
+      "places": [
+        "steppe",
+        "grassland",
+        "prairie",
+        "yurt"
+      ],
       "cues": [
-        "herd",
         "nomad",
-        "rider"
+        "felt tent",
+        "horseback",
+        "herdsman"
       ],
       "examples": [
         "The felt tent stood alone on the grassland with horses tethered outside and weather visible an hour away.",
@@ -3497,14 +4149,19 @@
         "audience hall",
         "pillar"
       ],
+      "places": [
+        "palace",
+        "throne",
+        "imperial court",
+        "throne hall"
+      ],
       "cues": [
         "emperor",
         "eunuch",
         "minister",
-        "official",
         "edict",
         "kowtow",
-        "dragon"
+        "imperial decree"
       ],
       "examples": [
         "The ministers knelt in two long rows between the red pillars, and far off on the dais the emperor let the silence run.",
@@ -3535,13 +4192,16 @@
         "stall",
         "drum tower"
       ],
+      "places": [
+        "capital",
+        "drum tower",
+        "main street"
+      ],
       "cues": [
-        "cart",
-        "banner",
         "hawker",
         "peddler",
         "sedan chair",
-        "carriage"
+        "ox cart"
       ],
       "examples": [
         "The street ran straight to the drum tower, silk shops and apothecaries on either side, a hawker crying pears above the rumble of the carts.",
@@ -3570,13 +4230,15 @@
         "gallery",
         "lattice"
       ],
+      "places": [
+        "teahouse",
+        "tea house",
+        "wine house"
+      ],
       "cues": [
-        "waiter",
         "storyteller",
-        "teapot",
-        "kettle",
-        "wine jar",
-        "dumpling"
+        "melon seeds",
+        "tea waiter"
       ],
       "examples": [
         "Upstairs in the teahouse the waiter wove between the tables with a kettle, and the storyteller slapped down his block as the room went quiet.",
@@ -3605,15 +4267,16 @@
         "stable",
         "wine flag"
       ],
+      "places": [
+        "inn",
+        "roadside inn",
+        "common room",
+        "wine flag"
+      ],
       "cues": [
         "innkeeper",
-        "waiter",
-        "swordsman",
-        "wine",
-        "saber",
-        "traveller",
-        "horse",
-        "bamboo hat"
+        "bamboo hat",
+        "inn servant"
       ],
       "examples": [
         "Under the wine flag of the roadside inn the swordsmen sat at the square tables with their sabers close to hand, and the waiter ran between them with jars of wine.",
@@ -3644,12 +4307,16 @@
         "jetty",
         "towpath"
       ],
+      "places": [
+        "water town",
+        "canal",
+        "arch bridge"
+      ],
       "cues": [
-        "boat",
         "boatman",
-        "oar",
-        "washing",
-        "umbrella"
+        "oil-paper umbrella",
+        "stone bridge",
+        "awning boat"
       ],
       "examples": [
         "The water town was all white walls and black tiles, the canal running between the houses, and every few steps a stone arch bridge crossed it.",
@@ -3678,13 +4345,17 @@
         "riverbank",
         "pavilion"
       ],
+      "places": [
+        "pleasure boat",
+        "painted boat",
+        "flower boat"
+      ],
       "cues": [
-        "lantern",
         "courtesan",
-        "poet",
         "zither",
+        "pipa",
         "boatwoman",
-        "music"
+        "floating lanterns"
       ],
       "examples": [
         "The painted pleasure boats lay moored in a line, their red lanterns doubled in the river, and a zither played somewhere behind a gauze curtain.",
@@ -3715,14 +4386,17 @@
         "incense burner",
         "stone steps"
       ],
+      "places": [
+        "temple",
+        "monastery",
+        "mountain temple",
+        "buddhist temple"
+      ],
       "cues": [
         "monk",
         "abbot",
         "incense",
-        "bell",
-        "prayer",
-        "pilgrim",
-        "sutra"
+        "incense burner"
       ],
       "examples": [
         "The stone steps climbed through the mist to the temple gate, where incense smoke hung under the eaves and a monk was sweeping leaves.",
@@ -3751,15 +4425,17 @@
         "registry",
         "records office"
       ],
+      "places": [
+        "archive",
+        "archives",
+        "registry",
+        "records office"
+      ],
       "cues": [
-        "scroll",
         "dossier",
-        "clerk",
-        "censor",
-        "seal",
-        "lamp",
-        "spy",
-        "secret file"
+        "secret file",
+        "censorate",
+        "bureau"
       ],
       "examples": [
         "The bureau was a square black building with no windows, and in its long corridors there was no sound but footsteps and the scratch of the clerks' brushes.",
@@ -3790,13 +4466,18 @@
         "lane",
         "quay"
       ],
+      "places": [
+        "fishing town",
+        "fishing village",
+        "harbour",
+        "quay",
+        "beach"
+      ],
       "cues": [
         "fisherman",
-        "net",
+        "fishing net",
         "salted fish",
-        "boat",
-        "tide",
-        "shell"
+        "sampan"
       ],
       "examples": [
         "The fishing boats lay tilted on the beach at low tide, and down every lane the eaves were hung with rows of salted fish.",
@@ -3827,16 +4508,16 @@
         "column",
         "ithaca"
       ],
+      "places": [
+        "megaron",
+        "palace",
+        "ithaca"
+      ],
       "cues": [
-        "king",
+        "suitor",
         "bard",
         "feast",
-        "suitor",
-        "spit",
-        "goblet",
-        "fleece",
-        "wine",
-        "shield"
+        "lyre"
       ],
       "examples": [
         "Smoke rose from the round hearth to the opening in the roof of the painted hall, and the suitors of the Greek palace lay on fleeces between the red columns, feasting.",
@@ -3866,14 +4547,20 @@
         "mast",
         "prow"
       ],
+      "places": [
+        "ship",
+        "deck",
+        "stern",
+        "prow",
+        "mast",
+        "galley"
+      ],
       "cues": [
         "oar",
         "sail",
         "oarsman",
         "helmsman",
-        "rope",
-        "wind",
-        "voyage"
+        "rowing bench"
       ],
       "examples": [
         "The black ship ran on before the wind with the oars shipped and the sail full above them, and the sea spread wine-dark to every side.",
@@ -3903,13 +4590,16 @@
         "island",
         "cliff"
       ],
+      "places": [
+        "cove",
+        "beach",
+        "island",
+        "bay"
+      ],
       "cues": [
-        "ship",
-        "hull",
-        "sand",
-        "goat",
         "driftwood",
-        "campfire"
+        "beached ship",
+        "shingle"
       ],
       "examples": [
         "The cove was a crescent of white sand between the rocks of the island, and the water in it so clear they could see the stones on the bottom.",
@@ -3939,13 +4629,16 @@
         "headland",
         "column"
       ],
+      "places": [
+        "sanctuary",
+        "temple",
+        "altar"
+      ],
       "cues": [
         "sacrifice",
-        "priest",
-        "offering",
-        "oracle",
         "libation",
-        "smoke"
+        "offering",
+        "oracle"
       ],
       "examples": [
         "The temple stood on the headland among the olive trees, its stone columns pale against the sea, and smoke rose from the altar where the sacrifice burned.",
@@ -3975,13 +4668,15 @@
         "spring",
         "meadow"
       ],
+      "places": [
+        "grotto",
+        "island",
+        "sea cave"
+      ],
       "cues": [
-        "vine",
-        "grape",
         "nymph",
-        "violet",
         "cypress",
-        "loom"
+        "violets"
       ],
       "examples": [
         "The grotto opened in the island's hillside, a vine heavy with grapes across its mouth and clear springs running out of it through the flowering meadows.",
@@ -4012,13 +4707,16 @@
         "pit",
         "hades"
       ],
+      "places": [
+        "underworld",
+        "hades",
+        "land of the dead",
+        "styx"
+      ],
       "cues": [
         "ghost",
-        "shade",
-        "dead",
-        "blood",
-        "prophecy",
-        "poplar"
+        "asphodel",
+        "shades of the dead"
       ],
       "examples": [
         "At the edge of the world they reached the grey shore of the underworld, where the rivers of Hades meet, and the pale shades came crowding up out of the mist.",
@@ -4046,19 +4744,20 @@
         "school",
         "blackboard"
       ],
+      "places": [
+        "classroom",
+        "schoolroom"
+      ],
       "cues": [
-        "desk",
-        "teacher",
-        "pupil",
-        "student",
+        "blackboard",
         "chalk",
+        "homework",
         "lesson",
-        "bell",
-        "homework"
+        "school desk"
       ],
       "examples": [
         "The bell went and chairs scraped back across the classroom, and the teacher was still writing the homework on the blackboard.",
-        "She sat at her old desk by the window, where someone had carved initials into the wood, and the school was silent around her."
+        "She sat at her old school desk by the window, where someone had carved initials into the wood, and the school was silent around her."
       ]
     },
     {
@@ -4084,13 +4783,16 @@
         "rubble",
         "duct"
       ],
+      "places": [
+        "abandoned building",
+        "derelict building",
+        "abandoned factory"
+      ],
       "cues": [
-        "body",
-        "dust",
-        "torch",
+        "graffiti",
         "flashlight",
-        "police",
-        "graffiti"
+        "broken windows",
+        "broken door"
       ],
       "examples": [
         "The stairwell of the abandoned building was choked with rubble, and his torch caught a water stain on the wall shaped like a map.",
@@ -4118,13 +4820,15 @@
         "hostess club",
         "booth"
       ],
+      "places": [
+        "hostess club",
+        "hostess bar",
+        "nightclub"
+      ],
       "cues": [
         "hostess",
-        "whisky",
-        "ice",
-        "piano",
-        "sofa",
-        "champagne"
+        "champagne",
+        "mama-san"
       ],
       "examples": [
         "In the hostess club a woman in a silk dress poured his whisky and laughed at his jokes, and the piano in the corner of the lounge played something slow.",
@@ -4152,15 +4856,16 @@
         "counter",
         "grill"
       ],
+      "places": [
+        "izakaya",
+        "yakitori bar"
+      ],
       "cues": [
-        "skewer",
+        "yakitori",
         "sake",
-        "beer",
-        "cook",
-        "chopsticks",
-        "salaryman",
-        "noren",
-        "yakitori"
+        "draft beer",
+        "edamame",
+        "noren"
       ],
       "examples": [
         "At the izakaya counter the cook turned the skewers over the charcoal, and the men beside them loosened their ties and called for more beer.",
@@ -4190,13 +4895,16 @@
         "atrium",
         "showroom"
       ],
+      "places": [
+        "department store",
+        "shopping mall",
+        "showroom"
+      ],
       "cues": [
+        "escalator",
         "perfume",
         "cosmetics",
-        "shop assistant",
-        "shopping bag",
-        "mannequin",
-        "gift"
+        "shopping bags"
       ],
       "examples": [
         "The department store smelled of a hundred perfumes, and at the foot of the escalator a shop assistant bowed to every customer who stepped on.",
@@ -4225,13 +4933,14 @@
         "hitting bay",
         "netting"
       ],
+      "places": [
+        "driving range",
+        "hitting bay",
+        "golf"
+      ],
       "cues": [
-        "club",
-        "swing",
-        "ball",
-        "tee",
-        "golfer",
-        "driver",
+        "golf ball",
+        "golf club",
         "ball machine"
       ],
       "examples": [
@@ -4261,12 +4970,16 @@
         "crosswalk",
         "shibuya"
       ],
+      "places": [
+        "scramble crossing",
+        "crossing",
+        "intersection",
+        "crosswalk",
+        "shibuya"
+      ],
       "cues": [
-        "crowd",
         "traffic light",
-        "screen",
-        "neon",
-        "umbrella"
+        "video billboard"
       ],
       "examples": [
         "The lights changed and the crowd surged across the crossing from every corner at once, under screens that flashed the same advert over and over.",
@@ -4295,14 +5008,17 @@
         "market",
         "awning"
       ],
+      "places": [
+        "night market",
+        "market",
+        "stall",
+        "food stall"
+      ],
       "cues": [
-        "skewer",
+        "skewers",
         "wok",
-        "vendor",
-        "bulb",
-        "snack",
-        "grill",
-        "noodle"
+        "street food",
+        "barbecue"
       ],
       "examples": [
         "The night market was packed shoulder to shoulder, smoke rolling off the grills and the vendors shouting over the hiss of the woks.",
@@ -4330,13 +5046,15 @@
         "dining room",
         "bistro"
       ],
+      "places": [
+        "restaurant",
+        "dining room",
+        "bistro"
+      ],
       "cues": [
-        "waiter",
         "menu",
         "wine list",
         "tablecloth",
-        "candle",
-        "dessert",
         "reservation"
       ],
       "examples": [
@@ -4366,14 +5084,19 @@
         "saloon",
         "barroom"
       ],
+      "places": [
+        "bar",
+        "pub",
+        "saloon",
+        "barroom"
+      ],
       "cues": [
         "bartender",
         "pint",
         "whisky",
-        "stool",
-        "tap",
-        "glass",
-        "jukebox"
+        "jukebox",
+        "bar stool",
+        "cocktail"
       ],
       "examples": [
         "He took a stool at the bar and the bartender pulled him a pint without being asked, and the jukebox changed to something old.",
@@ -4402,12 +5125,15 @@
         "pond",
         "boathouse"
       ],
+      "places": [
+        "park",
+        "city park",
+        "public park",
+        "boathouse"
+      ],
       "cues": [
-        "bench",
+        "park bench",
         "jogger",
-        "dog",
-        "pigeon",
-        "stroller",
         "picnic",
         "squirrel"
       ],
@@ -4440,13 +5166,17 @@
         "manhattan",
         "sidewalk"
       ],
+      "places": [
+        "avenue",
+        "manhattan",
+        "new york",
+        "skyscraper"
+      ],
       "cues": [
-        "cab",
-        "taxi",
-        "subway",
-        "steam",
+        "yellow cab",
         "doorman",
-        "traffic"
+        "steam vent",
+        "hot dog stand"
       ],
       "examples": [
         "Fifth Avenue ran straight between the skyscrapers of Manhattan, yellow cabs honking at the corner and steam rising from a grate in the street.",
@@ -4475,14 +5205,17 @@
         "campus",
         "podium"
       ],
+      "places": [
+        "lecture hall",
+        "lecture theatre",
+        "campus"
+      ],
       "cues": [
         "professor",
-        "student",
         "lecture",
         "projector",
-        "notebook",
-        "laptop",
-        "exam"
+        "podium",
+        "university"
       ],
       "examples": [
         "The lecture hall sloped down toward the podium, and the students filed in with coffee, opened their laptops and waited for the professor.",
@@ -4512,14 +5245,20 @@
         "locker room",
         "fitness centre"
       ],
+      "places": [
+        "gym",
+        "gymnasium",
+        "weight room",
+        "fitness centre",
+        "fitness center",
+        "locker room"
+      ],
       "cues": [
         "treadmill",
         "dumbbell",
         "barbell",
-        "trainer",
-        "workout",
-        "mirror",
-        "sweat"
+        "personal trainer",
+        "workout"
       ],
       "examples": [
         "The gym smelled of rubber and sweat, weights clanked back onto the rack, and a row of treadmills hummed under the long mirror.",
@@ -4549,14 +5288,24 @@
         "aisle",
         "galley"
       ],
+      "places": [
+        "airplane",
+        "aeroplane",
+        "aircraft",
+        "airliner",
+        "plane"
+      ],
       "cues": [
-        "seat",
         "flight attendant",
+        "stewardess",
         "seatbelt",
-        "window blind",
-        "engine",
+        "seat belt",
         "tray table",
-        "passenger"
+        "overhead locker",
+        "turbulence",
+        "window blind",
+        "cockpit",
+        "cabin lights"
       ],
       "examples": [
         "The cabin lights dimmed, the engines droned on, and she pulled the blind down over the little window and tipped her seat back.",
@@ -4586,13 +5335,17 @@
         "bunker",
         "clubhouse"
       ],
+      "places": [
+        "golf course",
+        "fairway",
+        "golf",
+        "clubhouse"
+      ],
       "cues": [
         "golfer",
         "caddie",
         "putter",
-        "flag",
-        "golf cart",
-        "hole"
+        "golf cart"
       ],
       "examples": [
         "The fairway ran green and even between the pines to the flag, a pond glinting beside the putting green, and he took his time lining up the putt.",
@@ -4622,14 +5375,19 @@
         "fairground",
         "theme park"
       ],
+      "places": [
+        "amusement park",
+        "funfair",
+        "fairground",
+        "theme park"
+      ],
       "cues": [
         "ferris wheel",
         "roller coaster",
         "carousel",
+        "merry-go-round",
         "candy floss",
-        "popcorn",
-        "ride",
-        "ticket"
+        "cotton candy"
       ],
       "examples": [
         "The Ferris wheel turned slowly over the amusement park, the roller coaster rattled past overhead, and the smell of popcorn drifted from the stalls.",
@@ -4659,14 +5417,17 @@
         "grandstand",
         "touchline"
       ],
+      "places": [
+        "stadium",
+        "arena",
+        "grandstand",
+        "touchline"
+      ],
       "cues": [
-        "fans",
-        "crowd",
-        "floodlight",
+        "floodlights",
         "referee",
-        "goal",
-        "match",
-        "chant"
+        "goalkeeper",
+        "kickoff"
       ],
       "examples": [
         "The stadium roared as the teams ran out onto the pitch, forty thousand voices under the floodlights and the grass shining wet below them.",
@@ -4696,14 +5457,18 @@
         "changing room",
         "poolside"
       ],
+      "places": [
+        "swimming pool",
+        "poolside",
+        "diving board",
+        "changing room"
+      ],
       "cues": [
         "swimmer",
         "chlorine",
         "goggles",
         "lifeguard",
-        "lengths",
-        "towel",
-        "stroke"
+        "swimming"
       ],
       "examples": [
         "The swimming pool was empty but for one swimmer doing lengths, the water throwing wavering light up the tiled walls and the air thick with chlorine.",
@@ -4732,14 +5497,17 @@
         "clay court",
         "tennis club"
       ],
+      "places": [
+        "tennis court",
+        "clay court",
+        "tennis club",
+        "tennis"
+      ],
       "cues": [
         "racket",
-        "ball",
-        "net",
-        "serve",
-        "coach",
+        "tennis ball",
         "umpire",
-        "rally"
+        "baseline"
       ],
       "examples": [
         "On the tennis court the ball came back and forth across the net, and she bent to pick another one off the red clay by the baseline.",
@@ -4768,14 +5536,17 @@
         "exhibition",
         "art museum"
       ],
+      "places": [
+        "museum",
+        "art gallery",
+        "gallery",
+        "exhibition"
+      ],
       "cues": [
         "painting",
-        "frame",
-        "guard",
         "sculpture",
         "curator",
-        "canvas",
-        "bench"
+        "display case"
       ],
       "examples": [
         "The gallery was hushed, and she stood a long time before the painting in its gilt frame while the guard shifted his weight by the door.",
@@ -4804,12 +5575,15 @@
         "auditorium",
         "organ loft"
       ],
+      "places": [
+        "concert hall",
+        "symphony hall",
+        "organ loft"
+      ],
       "cues": [
         "orchestra",
         "conductor",
-        "piano",
         "violin",
-        "applause",
         "symphony",
         "music stand"
       ],
@@ -4839,14 +5613,16 @@
         "karaoke room",
         "ktv"
       ],
+      "places": [
+        "karaoke",
+        "karaoke room",
+        "ktv",
+        "karaoke box"
+      ],
       "cues": [
         "microphone",
-        "song",
         "lyrics",
-        "tambourine",
-        "screen",
-        "singer",
-        "remote"
+        "tambourine"
       ],
       "examples": [
         "In the karaoke room the lyrics scrolled across the big screen, and he held the microphone in both hands and sang the old love song badly.",
@@ -4875,14 +5651,18 @@
         "game arcade",
         "claw machine"
       ],
+      "places": [
+        "game arcade",
+        "game centre",
+        "video arcade",
+        "amusement arcade",
+        "arcade"
+      ],
       "cues": [
-        "token",
-        "coin",
+        "claw machine",
+        "arcade machine",
         "joystick",
-        "high score",
-        "plush toy",
-        "crane",
-        "game"
+        "high score"
       ],
       "examples": [
         "The arcade was all flashing screens and jingles, and he fed coins into the claw machine while she pressed her face to the glass.",
@@ -4911,13 +5691,17 @@
         "reading room",
         "stacks"
       ],
+      "places": [
+        "library",
+        "school library",
+        "reading room"
+      ],
       "cues": [
         "librarian",
-        "book",
-        "shelf",
+        "bookshelves",
+        "library card",
         "borrowing card",
-        "date stamp",
-        "student"
+        "date stamp"
       ],
       "examples": [
         "The school library was quiet but for turning pages, and she sat at the far table by the window with the borrowing card tucked into her book.",
@@ -4946,13 +5730,15 @@
         "school roof",
         "roof"
       ],
+      "places": [
+        "school rooftop",
+        "school roof",
+        "rooftop",
+        "roof"
+      ],
       "cues": [
-        "student",
-        "uniform",
-        "fence",
-        "lunch box",
-        "water tank",
-        "wind"
+        "school uniform",
+        "lunch box"
       ],
       "examples": [
         "At lunch she climbed the stairs to the school rooftop and sat against the water tank, the fence humming in the wind and the town spread out below.",
@@ -4982,14 +5768,16 @@
         "precinct",
         "headquarters"
       ],
+      "places": [
+        "police station",
+        "squad room",
+        "precinct",
+        "investigation headquarters"
+      ],
       "cues": [
-        "detective",
-        "whiteboard",
         "case file",
-        "suspect",
-        "phone",
-        "badge",
-        "ashtray"
+        "police badge",
+        "task force"
       ],
       "examples": [
         "The squad room was blue with smoke, the phones ringing on every desk, and the detective pinned another photograph to the whiteboard beside the map.",
@@ -5018,14 +5806,16 @@
         "court hall",
         "magistrate's hall"
       ],
+      "places": [
+        "yamen",
+        "magistrate's court"
+      ],
       "cues": [
         "magistrate",
         "constable",
         "gavel",
         "petition",
-        "accused",
-        "confession",
-        "prisoner"
+        "yamen runners"
       ],
       "examples": [
         "The magistrate slammed the gavel on his table beneath the great plaque, and the constables struck their staves on the yamen floor as the accused knelt.",
@@ -5053,13 +5843,16 @@
         "bookstore",
         "book stall"
       ],
+      "places": [
+        "bookshop",
+        "bookstore",
+        "book stall",
+        "secondhand bookshop"
+      ],
       "cues": [
         "bookseller",
-        "book",
-        "ladder",
         "first edition",
-        "lamp",
-        "counter"
+        "secondhand books"
       ],
       "examples": [
         "The bookshop was narrow and tall, a ladder leaning against the shelves, and the bookseller was reading behind the counter under a green lamp.",
@@ -5088,14 +5881,16 @@
         "window display",
         "fashion house"
       ],
+      "places": [
+        "boutique",
+        "fitting room",
+        "window display",
+        "fashion house"
+      ],
       "cues": [
-        "dress",
-        "scarf",
-        "shop assistant",
         "mannequin",
-        "rail",
-        "silk",
-        "price tag"
+        "price tag",
+        "clothes rail"
       ],
       "examples": [
         "The boutique window held only three dresses, and inside the shop assistant folded a silk scarf into tissue paper as if it were alive.",
@@ -5123,14 +5918,15 @@
         "pawn shop",
         "grille"
       ],
+      "places": [
+        "pawnshop",
+        "pawn shop",
+        "grille"
+      ],
       "cues": [
         "pawnbroker",
         "pawn ticket",
-        "ledger",
-        "watch",
-        "ring",
-        "jewellery",
-        "debt"
+        "pawn"
       ],
       "examples": [
         "The pawnbroker held the watch up to the lamp behind his grille for a long time, then wrote a figure in the ledger and pushed the ticket across.",
@@ -5159,13 +5955,16 @@
         "drugstore",
         "dispensary"
       ],
+      "places": [
+        "pharmacy",
+        "chemist",
+        "drugstore",
+        "dispensary"
+      ],
       "cues": [
         "pharmacist",
         "prescription",
-        "medicine",
-        "pill",
-        "white coat",
-        "bottle"
+        "medicine shelves"
       ],
       "examples": [
         "The pharmacist in her white coat counted the pills into a little envelope behind the counter, and the bell over the pharmacy door rang once.",
@@ -5194,14 +5993,15 @@
         "staircase",
         "boarding house"
       ],
+      "places": [
+        "apartment",
+        "boarding house",
+        "wooden apartment"
+      ],
       "cues": [
-        "shoes",
-        "door",
-        "neighbour",
-        "tenant",
         "landlady",
-        "laundry",
-        "tatami"
+        "tenant",
+        "shared toilet"
       ],
       "examples": [
         "The corridor of the wooden apartment was narrow, shoes set out by every door, and the iron staircase rang under his feet as he climbed to the second floor.",
@@ -5229,15 +6029,15 @@
         "housing estate",
         "stairwell"
       ],
+      "places": [
+        "apartment block",
+        "housing estate",
+        "apartment"
+      ],
       "cues": [
-        "family",
-        "television",
-        "sofa",
-        "grandmother",
-        "bicycle",
         "thermos",
         "enamel basin",
-        "cabbage"
+        "security door"
       ],
       "examples": [
         "In the concrete stairwell of the old apartment block cabbages were stacked on every landing for the winter, and the family's door on the fifth floor had its New Year paper pasted on.",
@@ -5267,13 +6067,16 @@
         "brooklyn",
         "row house"
       ],
+      "places": [
+        "brownstone",
+        "stoop",
+        "townhouse",
+        "brooklyn",
+        "row house"
+      ],
       "cues": [
-        "neighbour",
-        "railing",
-        "front door",
-        "leaves",
-        "plane tree",
-        "parked car"
+        "fire escape",
+        "plane tree"
       ],
       "examples": [
         "They sat on the stoop of their Brooklyn brownstone in the evening, leaves drifting onto the steps, and watched the neighbours come home under the plane trees.",
@@ -5302,13 +6105,16 @@
         "paris",
         "brasserie"
       ],
+      "places": [
+        "café terrace",
+        "boulevard",
+        "paris",
+        "brasserie"
+      ],
       "cues": [
-        "waiter",
-        "espresso",
         "croissant",
         "wicker chair",
-        "newspaper",
-        "awning"
+        "pastis"
       ],
       "examples": [
         "They took a table on the café terrace facing the boulevard, and the waiter brought two espressos and left them alone to watch Paris go by.",
@@ -5338,13 +6144,17 @@
         "observation deck",
         "penthouse"
       ],
+      "places": [
+        "skyline",
+        "pudong",
+        "lujiazui",
+        "observation deck",
+        "penthouse"
+      ],
       "cues": [
-        "city lights",
-        "window",
-        "glass",
-        "neon",
-        "river",
-        "view"
+        "oriental pearl tower",
+        "skyscraper",
+        "floor-to-ceiling window"
       ],
       "examples": [
         "From the observation deck on the ninetieth floor the Lujiazui skyline was a forest of lit glass towers, and the Huangpu river curved below like a band of light.",
@@ -5374,13 +6184,17 @@
         "inner court",
         "palace lane"
       ],
+      "places": [
+        "palace wall",
+        "forbidden city",
+        "inner court",
+        "palace lane"
+      ],
       "cues": [
         "concubine",
         "eunuch",
-        "maid",
-        "lantern",
-        "snow",
-        "sedan chair"
+        "palace maid",
+        "consort"
       ],
       "examples": [
         "The lane ran on between the high red palace walls, golden roofs just showing above them, and a eunuch hurried past her with his head down.",
@@ -5410,14 +6224,15 @@
         "examination compound",
         "watchtower"
       ],
+      "places": [
+        "examination hall",
+        "examination cell",
+        "examination compound"
+      ],
       "cues": [
-        "scholar",
-        "candidate",
-        "brush",
         "inkstone",
-        "essay",
         "proctor",
-        "exam"
+        "imperial examination"
       ],
       "examples": [
         "In the examination compound each candidate sat alone in a brick cell barely wide enough to turn in, grinding ink and writing with his brush while officials paced under the eaves.",
@@ -5447,14 +6262,17 @@
         "city wall",
         "battlement"
       ],
+      "places": [
+        "city gate",
+        "city wall",
+        "gatehouse",
+        "battlement",
+        "watchtower"
+      ],
       "cues": [
-        "guard",
-        "soldier",
-        "banner",
-        "siege",
         "sentry",
-        "cart",
-        "snow"
+        "siege",
+        "drawbridge"
       ],
       "examples": [
         "The city gate loomed over the road, its gatehouse tower dark against the snow, and the guards at the arch stamped their feet and checked every cart.",
@@ -5483,14 +6301,14 @@
         "lair",
         "cave mouth"
       ],
+      "places": [
+        "cave",
+        "cave mouth"
+      ],
       "cues": [
-        "sheep",
-        "goat",
-        "cheese",
-        "boulder",
-        "shepherd",
+        "cyclops",
         "giant",
-        "fire"
+        "boulder"
       ],
       "examples": [
         "The cave was vast and smelled of sheep, pens of lambs and kids along its walls and great round cheeses drying in wicker racks by the fire.",
@@ -5519,14 +6337,18 @@
         "troy",
         "scaean gate"
       ],
+      "places": [
+        "citadel",
+        "rampart",
+        "troy",
+        "scaean gate",
+        "walled city"
+      ],
       "cues": [
-        "warrior",
-        "spear",
         "chariot",
-        "fleet",
         "siege",
-        "shield",
-        "helmet"
+        "wooden horse",
+        "trojans"
       ],
       "examples": [
         "The great walls of Troy rose above the plain, towers and gates of massive stone, and from the ramparts the old king watched the chariots raise the dust below.",
@@ -5555,15 +6377,18 @@
         "alehouse",
         "inn"
       ],
+      "places": [
+        "tavern",
+        "taproom",
+        "alehouse",
+        "inn"
+      ],
       "cues": [
         "innkeeper",
         "ale",
-        "cask",
         "tankard",
-        "bard",
-        "fiddler",
-        "stew",
-        "brawl"
+        "mead",
+        "cask"
       ],
       "examples": [
         "The tavern was low and smoky, a fire roaring in the hearth, and the innkeeper drew ale from a cask while a fiddler played in the corner.",
@@ -5593,14 +6418,16 @@
         "merchant house",
         "fire tower"
       ],
+      "places": [
+        "edo",
+        "machiya",
+        "merchant house",
+        "fire tower"
+      ],
       "cues": [
-        "samurai",
         "ronin",
         "noren",
-        "merchant",
-        "sword",
-        "palanquin",
-        "sandals"
+        "palanquin"
       ],
       "examples": [
         "The street was lined with lattice-fronted townhouses, indigo noren hanging over the shop doors, and a samurai with two swords at his hip ducked out of a merchant house.",
@@ -5629,14 +6456,16 @@
         "tenshu",
         "castle keep"
       ],
+      "places": [
+        "castle",
+        "castle keep",
+        "moat",
+        "tenshu"
+      ],
       "cues": [
         "daimyo",
-        "samurai",
         "retainer",
-        "banner",
-        "armour",
-        "lord",
-        "pine"
+        "shogun"
       ],
       "examples": [
         "The castle rose in white tiers above the stone ramparts, its dark roofs curving at every level, and the daimyo's banners hung still over the moat.",
@@ -5665,14 +6494,17 @@
         "veranda",
         "alcove"
       ],
+      "places": [
+        "samurai residence",
+        "samurai house",
+        "veranda",
+        "engawa"
+      ],
       "cues": [
-        "samurai",
         "katana",
-        "armour",
         "shoji",
         "retainer",
-        "wife",
-        "sword"
+        "samurai"
       ],
       "examples": [
         "The samurai knelt on the tatami facing the garden, his swords on the rack in the alcove behind him, and did not turn when his wife slid the shoji open.",
@@ -5701,14 +6533,20 @@
         "tatami",
         "sunken hearth"
       ],
+      "places": [
+        "tea room",
+        "tea hut",
+        "sunken hearth"
+      ],
       "cues": [
-        "tea master",
-        "tea bowl",
-        "whisk",
-        "kettle",
+        "tea",
+        "green tea",
         "matcha",
-        "guest",
-        "flower"
+        "tea bowl",
+        "tea master",
+        "whisk",
+        "tea ceremony",
+        "tatami"
       ],
       "examples": [
         "In the tea room the master whisked the matcha in the bowl without a sound, and the iron kettle over the sunken hearth sang very softly.",
@@ -5738,14 +6576,16 @@
         "inn",
         "tokaido"
       ],
+      "places": [
+        "post town",
+        "post station",
+        "tokaido",
+        "inn"
+      ],
       "cues": [
-        "traveller",
-        "lantern",
         "straw sandals",
-        "pilgrim",
         "palanquin",
-        "horse",
-        "cedar"
+        "packhorse"
       ],
       "examples": [
         "At dusk they reached the post town on the old Tokaido road, lanterns lit under the eaves of every inn, and a maid came out to wash the dust from their feet.",
@@ -5775,14 +6615,18 @@
         "cloud sea",
         "pinnacle"
       ],
+      "places": [
+        "summit",
+        "cloud sea",
+        "sea of clouds",
+        "mountain peak",
+        "peak",
+        "pinnacle"
+      ],
       "cues": [
-        "immortal",
-        "crane",
         "cultivator",
         "flying sword",
-        "pine",
-        "mist",
-        "disciple"
+        "crane"
       ],
       "examples": [
         "The peaks rose out of the cloud sea like islands, twisted pines on every ledge, and a crane flew between them toward the pavilion on the summit.",
@@ -5812,14 +6656,17 @@
         "sect hall",
         "martial hall"
       ],
+      "places": [
+        "sect",
+        "sect hall",
+        "training ground",
+        "martial hall"
+      ],
       "cues": [
         "disciple",
-        "master",
-        "sword",
-        "censer",
-        "sparring",
-        "elder",
-        "robe"
+        "sect master",
+        "sect elder",
+        "sparring"
       ],
       "examples": [
         "At dawn the disciples of the sect drilled with their swords on the training ground before the great hall, their white robes moving as one.",
@@ -5849,15 +6696,15 @@
         "meditation cave",
         "rock pool"
       ],
+      "places": [
+        "cave dwelling",
+        "meditation cave",
+        "hermitage"
+      ],
       "cues": [
         "hermit",
         "meditation",
-        "cultivation",
-        "scroll",
-        "incense",
-        "spring",
-        "lamp",
-        "qi"
+        "cultivation"
       ],
       "examples": [
         "In the mouth of his cave high on the cliff the hermit sat cross-legged on a stone platform in secluded cultivation, water dripping into the rock pool behind him.",
@@ -5888,14 +6735,16 @@
         "rostra",
         "senate house"
       ],
+      "places": [
+        "forum",
+        "basilica",
+        "rostra",
+        "senate house"
+      ],
       "cues": [
         "senator",
         "toga",
-        "orator",
-        "statue",
-        "legionary",
-        "marble",
-        "citizen"
+        "orator"
       ],
       "examples": [
         "The senators crossed the forum in their white togas, between the marble temples and the statues on their pedestals, arguing all the way to the senate house.",
@@ -5924,14 +6773,16 @@
         "peristyle",
         "mosaic floor"
       ],
+      "places": [
+        "atrium",
+        "roman villa",
+        "peristyle",
+        "mosaic floor"
+      ],
       "cues": [
-        "slave",
-        "fountain",
         "fresco",
-        "couch",
-        "wine",
-        "patron",
-        "toga"
+        "toga",
+        "impluvium"
       ],
       "examples": [
         "Rain fell through the open roof of the Roman villa's atrium into the shallow pool, and the slaves moved softly over the mosaic floor between the painted walls.",
@@ -5959,14 +6810,15 @@
         "arena",
         "colosseum"
       ],
+      "places": [
+        "amphitheatre",
+        "amphitheater",
+        "arena",
+        "colosseum"
+      ],
       "cues": [
         "gladiator",
-        "sand",
-        "crowd",
-        "lion",
-        "emperor",
-        "trident",
-        "net"
+        "trident"
       ],
       "examples": [
         "The gladiators came out onto the sand of the arena, and the whole amphitheatre rose around them in a roar that shook the stone.",
@@ -5996,14 +6848,17 @@
         "curtain wall",
         "portcullis"
       ],
+      "places": [
+        "castle",
+        "castle courtyard",
+        "bailey",
+        "curtain wall",
+        "portcullis"
+      ],
       "cues": [
         "knight",
         "squire",
-        "horse",
-        "banner",
-        "armour",
-        "well",
-        "guard"
+        "jousting"
       ],
       "examples": [
         "Knights clattered into the castle bailey under the raised portcullis, and squires ran to take their horses while the banners snapped on the towers.",
@@ -6032,14 +6887,15 @@
         "banquet hall",
         "fireplace"
       ],
+      "places": [
+        "great hall",
+        "banquet hall",
+        "high table"
+      ],
       "cues": [
         "feast",
-        "lord",
-        "goblet",
         "minstrel",
-        "roast",
-        "toast",
-        "knight"
+        "roast boar"
       ],
       "examples": [
         "The castle's great hall was loud with the feast, the trestle tables laden with roasts and candles, and at the high table the lord raised his goblet to the bride.",
@@ -6067,15 +6923,16 @@
         "smithy",
         "workshop"
       ],
+      "places": [
+        "forge",
+        "smithy"
+      ],
       "cues": [
         "blacksmith",
         "anvil",
-        "hammer",
         "tongs",
-        "sparks",
-        "apprentice",
-        "horseshoe",
-        "bellows"
+        "bellows",
+        "horseshoe"
       ],
       "examples": [
         "In the forge the blacksmith drew the glowing iron from the fire with his tongs and laid it on the anvil, and the hammer rang out across the village.",
@@ -6105,14 +6962,20 @@
         "viewport",
         "module"
       ],
+      "places": [
+        "space station",
+        "spaceship",
+        "spacecraft",
+        "airlock",
+        "viewport"
+      ],
       "cues": [
         "astronaut",
-        "crew",
-        "hatch",
         "zero gravity",
+        "spacesuit",
+        "hatch",
         "planet",
-        "orbit",
-        "spacesuit"
+        "outer space"
       ],
       "examples": [
         "The corridor of the space station curved away ahead, white panels lit from within, and through the viewport the planet turned slowly below.",
@@ -6142,13 +7005,18 @@
         "crater",
         "spire"
       ],
+      "places": [
+        "alien world",
+        "alien planet",
+        "alien landscape"
+      ],
       "cues": [
-        "spacesuit",
-        "explorer",
         "rover",
-        "moons",
         "lander",
-        "helmet"
+        "twin moons",
+        "spacesuit",
+        "alien",
+        "alien civilisation"
       ],
       "examples": [
         "They stepped down from the lander onto the alien world, violet sky above and two moons low over a plain of strange rock and pale sand.",
@@ -6176,14 +7044,18 @@
         "school of magic",
         "dining hall"
       ],
+      "places": [
+        "school of magic",
+        "magic academy",
+        "dining hall",
+        "wizarding school"
+      ],
       "cues": [
-        "mage",
+        "wand",
         "wizard",
-        "spellbook",
-        "apprentice",
-        "spell",
-        "professor",
-        "wand"
+        "witch",
+        "mage",
+        "spell"
       ],
       "examples": [
         "The apprentices ate at the long tables of the academy's dining hall, spellbooks open beside their plates and blue flames flickering in the lanterns overhead.",
@@ -6211,14 +7083,16 @@
         "hoard",
         "treasure chamber"
       ],
+      "places": [
+        "lair",
+        "dragon's lair",
+        "hoard",
+        "treasure chamber"
+      ],
       "cues": [
         "dragon",
-        "gold",
-        "treasure",
-        "scales",
-        "coins",
-        "thief",
-        "smoke"
+        "dragon scales",
+        "dragon fire"
       ],
       "examples": [
         "The dragon slept on its hoard in the depths of the lair, gold coins and goblets heaped around its coils, and smoke rose from its nostrils with every breath.",
@@ -6246,15 +7120,15 @@
         "market",
         "stall"
       ],
+      "places": [
+        "lagos",
+        "market",
+        "open-air market"
+      ],
       "cues": [
-        "trader",
-        "fabric",
-        "pepper",
-        "umbrella",
         "danfo",
-        "bus",
-        "haggling",
-        "ankara"
+        "ankara",
+        "haggling"
       ],
       "examples": [
         "The market in Lagos went on for miles, stall after stall under coloured umbrellas, traders shouting prices over heaps of peppers and bolts of bright fabric.",
@@ -6284,14 +7158,15 @@
         "taqueria",
         "zocalo"
       ],
+      "places": [
+        "mexico city",
+        "taqueria"
+      ],
       "cues": [
         "taco",
-        "jacaranda",
-        "mariachi",
-        "vendor",
-        "balcony",
         "tortilla",
-        "church bell"
+        "mariachi",
+        "jacaranda"
       ],
       "examples": [
         "The street in Mexico City was purple with jacaranda blossom, the colonial houses painted ochre and pink, and the taco stand on the corner was already smoking.",
@@ -6322,14 +7197,15 @@
         "deck",
         "waterfront"
       ],
+      "places": [
+        "ferry",
+        "bosphorus",
+        "istanbul"
+      ],
       "cues": [
-        "gull",
-        "tea glass",
-        "minaret",
-        "dome",
-        "wake",
         "simit",
-        "passenger"
+        "tea glass",
+        "ferry terminal"
       ],
       "examples": [
         "The ferry crossed the Bosphorus in the grey afternoon, gulls hanging over the wake, and the minarets of Istanbul rose above the water on the far shore.",
@@ -6359,13 +7235,16 @@
         "pigeon coop",
         "minaret"
       ],
+      "places": [
+        "cairo",
+        "rooftop",
+        "pigeon coop",
+        "minaret"
+      ],
       "cues": [
-        "pigeon",
         "satellite dish",
         "call to prayer",
-        "laundry",
-        "pyramid",
-        "water tank"
+        "muezzin"
       ],
       "examples": [
         "From the rooftops of Cairo the minarets rose on every side into the dusty gold of sunset, and the call to prayer began from one and then from all of them.",
@@ -6394,13 +7273,17 @@
         "courtyard",
         "marrakech"
       ],
+      "places": [
+        "riad",
+        "medina",
+        "marrakech"
+      ],
       "cues": [
         "fountain",
         "orange tree",
         "mint tea",
         "zellige",
-        "lantern",
-        "cushion"
+        "tagine"
       ],
       "examples": [
         "The riad was a Moroccan house turned inward, its rooms opening onto a tiled courtyard with a fountain and orange trees, and no window at all on the street of the medina.",
@@ -6429,14 +7312,16 @@
         "manor",
         "estate"
       ],
+      "places": [
+        "drawing room",
+        "country house",
+        "manor",
+        "manor house"
+      ],
       "cues": [
         "butler",
-        "tea tray",
-        "piano",
-        "portrait",
-        "fireplace",
-        "visitor",
-        "footman"
+        "footman",
+        "tea tray"
       ],
       "examples": [
         "Tea was brought into the drawing room, and she sat very straight on the sofa by the fireplace while the portraits of his ancestors looked down on her.",

@@ -15,21 +15,26 @@ brightness, no people, no legible text, period and culture, and the filename con
 The section groupings below are historical, recording when each scene was added. They mean nothing
 to the app and the numbering has gaps where scenes were retired.
 
-## Writing a new prompt? Write its keywords, cues and examples too
+## Writing a new prompt? Write its keywords, places, cues and examples too
 
-A prompt makes the scene *exist*. Three fields in `manifest.json` are what make it get *chosen*,
+A prompt makes the scene *exist*. Four fields in `manifest.json` are what make it get *chosen*,
 and the moment to write them is while you still have the picture in your head.
 
 - **`keywords`** — nouns naming the **place or part of one**: `bedroom`, `wardrobe`, `aisle`.
-  These are also pooled across every scene into the vocabulary that decides whether a page
-  describes anywhere at all, so they must name somewhere.
-- **`cues`** — everything else a page set here would say: people, things, actions. `bed`,
-  `pillow`, `duvet` for a bedroom; `judge`, `verdict` for a courtroom. Not pooled, so ordinary
-  words are safe and wanted here.
+  These are pooled across every scene into the vocabulary that decides whether a page describes
+  anywhere at all, so they must name somewhere; broad words like `street` are fine here.
+- **`places`** — the words that name **this** scene: where it is. `bedroom`; `tea room`;
+  `departure gate`. A page that uses one, while the encoder already ranks the scene near the top,
+  switches the background on that page.
+- **`cues`** — things that point at this place even when no place is named, and that a reader
+  rarely meets anywhere else: `pillow`, `duvet` for a bedroom; `tea`, `tea bowl` for a tea room;
+  `seatbelt` for a plane. Not everyday things (`door`, `seat`, `table`) and not people who go
+  everywhere (`police`, `teacher`): measured on three books, those named the wrong scene most.
+  See README.md for the numbers.
 - **`examples`** — two short passages written as a novel would read, not as a caption. A page
   finds the scene through these more than through the description.
 
-A page whose text contains a keyword or cue, for a scene the matcher already ranks highly,
+A page whose text contains a place word or cue, for a scene the matcher already ranks highly,
 switches the background **on that page**. Nothing else in the system is that fast or that
 reliable, so a scene with thin lists is close to invisible.
 

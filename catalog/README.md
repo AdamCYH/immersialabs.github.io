@@ -51,7 +51,7 @@ art.
 
 1. **Write the prompt and the text together.** Start from `CATALOG-MAP.md`, which shows the holes.
    The prompt goes in `PROMPTS.md`. The entry — `id`, `name`, `world`, `kind`, `description`,
-   `keywords`, `cues`, `examples` — goes in a wave file in `staged/`, with `world` and `kind` taken
+   `keywords`, `places`, `cues`, `examples` — goes in a wave file in `staged/`, with `world` and `kind` taken
    from `taxonomy.json`. The person who decides what is in the picture is the only one who knows
    what a page set there would say, and those fields are what make the scene findable. See the
    sections below.
@@ -77,8 +77,12 @@ art.
    the common mistake. Run it after the merge: it records measurements only for scenes already in
    the manifest.
 6. Bump `version` and push to `main`.
-7. **Purge the CDN**, or readers keep the old catalog for up to twelve hours:
+7. **Purge the CDN**, or readers keep the old catalog for up to twelve hours - but only once
+   GitHub itself serves the new version. A purge refetches from GitHub, and on 2026-09-23 the raw
+   file lagged the push by about three minutes, so a purge straight after pushing can cache the old
+   version again. Check first, then purge:
 
+       curl -s https://raw.githubusercontent.com/AdamCYH/infinite-reading/main/catalog/manifest.json | head -c 60
        curl https://purge.jsdelivr.net/gh/AdamCYH/infinite-reading@main/catalog/manifest.json
 
    jsDelivr caches a branch at the edge for twelve hours (`s-maxage=43200`), and different edges
@@ -185,7 +189,8 @@ against. Scenes carry one block per profile; a client pins one id and reads only
         "scrim-multiply-1": { "scrim": 0.58, "saturation": 1.2 }
       },
       "keywords": ["bedroom", "wardrobe"],        // pooled place vocabulary
-      "cues":     ["bed", "pillow"],              // naming only; see below
+      "places":   ["bedroom"],                    // names this scene; see below
+      "cues":     ["bed", "pillow"],              // names this scene, as a thing in it
       "examples": ["...", "..."]
     }]
 
@@ -216,60 +221,74 @@ and ignores the others.
 
 One file therefore serves every app version, and content — 99% of the bytes — is written once.
 
-## `keywords` and `cues`: two lists, because there are two jobs
+## `keywords`, `places` and `cues`: three lists, because there are two jobs
 
 Words attached to a scene do two different things in the app, and a word can be right for one and
-wrong for the other. That is why there are two fields.
+wrong for the other.
 
-**Naming one scene** is what both lists do. When a page's text contains one of them, and the
-encoder has already ranked that scene in its top ten, the scene is lifted and the page counts as
-*naming* it. A named scene becomes the background **on that page**, skipping the cooldown. This is
-the fastest and most reliable route in the system, and it is why a page that says "walking into
-the kitchen" shows a kitchen instead of waiting three pages for the slow route to agree.
+**Deciding whether a page describes anywhere at all** is what `keywords` do. Every scene's keywords
+are pooled into one vocabulary with the words of every scene's name, and how many of them a page
+uses is half of the place signal, which weights how much that page counts towards the running
+evidence. Broad words are right here: `street`, `sea` and `window` all say a page is somewhere.
+Measured on the labelled corpus, the pool separates place from placeless at **0.80**; pooling the
+naming words as well drops it (0.877 to 0.824 when this was first measured), and cutting the
+keywords down to words fit for naming drops it to **0.69**. So `keywords` are left to this job.
 
-**Deciding whether a page describes anywhere at all** is what `keywords` alone does. Every scene's
-keywords are pooled into one vocabulary, and the share of a page's words drawn from it is half of
-the place signal, which weights how much that page counts towards the running evidence.
+**Naming one scene** is what `places` and `cues` do. When a page's text contains one of them, and
+the encoder has already ranked that scene in its top ten, the scene is lifted and the page counts
+as *naming* it. A named scene becomes the background **on that page**, skipping the cooldown. This
+is the fastest route in the system, which is why the words have to be right: a wrong one changes
+the background at once.
 
-The difference matters because the second job has no guard. Naming only ever applies to a scene
-the matcher already likes, so `bed` is safe and correct for Bedroom, Morning. The same word in the
-pooled vocabulary fires on a page about an illness, which depicts nowhere. Measured on the
-labelled corpus: pooling the naming words drops separation from **0.877 to 0.824**, which is worse
-than having no catalog vocabulary at all.
+| field | job | put here |
+| --- | --- | --- |
+| `keywords` | pooled: is this page anywhere? | place words, broad or narrow: `street`, `bedroom`, `aisle`, `ghat` |
+| `places` | names this scene | **where** the scene is: `bedroom`, `tea room`, `departure gate`, `hutong` |
+| `cues` | names this scene, as a thing in it | **things** that point at the place even when no place is named, and that a reader rarely meets anywhere else: `tea`, `futon`, `seatbelt`, `barista` |
+
+An app that knows `places` names a scene with its places and cues only. An older one ignores
+`places` and names it with its keywords, cues and the words of its name, as before. `keywords`
+never change meaning.
+
+### What to write in `places` and `cues`
+
+Measured on three books - 白夜行, the first part of 三体 and the Odyssey - the words that named
+the wrong scene were, in order of harm:
+
+- **the words of the scene's name**: `house` named Country House Drawing Room on 257 pages of
+  the Odyssey and fitted the chapter on none. The name is no longer vocabulary for naming; put the
+  words worth having into `places`.
+- **everyday things**: `door`, `table`, `window`, `glass`, `fire`, `car`, `wine`, `gold`.
+- **people who go everywhere**: `police` (188 wrong of 321 in 白夜行), `detective`, `teacher`,
+  `king`, `soldier`, `merchant`. People tied to one place are fine: `barista`, `flight attendant`.
+- **the right word in the wrong place**: a Greek harbour is not Tropical Harbour, a palace's
+  court is not a Courtroom. Leave such a word out rather than keep it for the one case it fits.
 
 So:
 
-| field | goes in the pooled place vocabulary | put here |
-| --- | --- | --- |
-| `keywords` | yes | words that name a **place or part of one**: `bedroom`, `wardrobe`, `aisle`, `ghat`, `izakaya` |
-| `cues` | no | everything else a page set here would say: **people** (`judge`, `barista`), **things** (`bed`, `suitcase`, `kettle`), **actions** (`boarding`, `verdict`) |
+- **`places` say where.** Never an object, a person, the weather or an activity.
+- **`cues` are things that point at one place.** `tea` names the tea room on a page that only
+  drinks tea; `seat` names nothing, since every room has one.
+- **Sibling scenes may share a word.** `train` is on both train scenes and `temple` on four
+  temples: when two of them lead, the word names neither and the encoder chooses between them.
+- **Plurals are handled**, including `birches`, `paddies` and `shelves`. Write the singular. A word
+  that is not plain letters - `café`, `high-rise`, `shepherd's hut` - is looked for as written.
 
-A word belongs in exactly one of the two; a test fails if it appears in both.
-
-### What to write
-
-Ask: **what nouns would appear on a page set here?** Then sort them by the table above. Eight to
-twelve across both lists is typical; more is not better.
-
-For Bedroom, Morning: `keywords` are `bedroom`, `wardrobe`, `curtain`; `cues` are `bed`,
-`blanket`, `duvet`, `mattress`, `pillow`, `sheet`.
-
-- **Name the place, not the mood.** `cathedral`, `motel`, `ghat`, `izakaya` are evidence.
-  `melancholy`, `vast`, `golden` are not, and adding them costs separation - measured.
-- **The scene's name is vocabulary too.** "Supermarket Aisle" contributes `supermarket` and
-  `aisle` without being listed. A scene called "Somewhere Quiet" contributes nothing.
-- **Sharing a word with another scene is fine.** `courtyard` is on eight scenes. The encoder
-  decides which is in play; the word only breaks the tie.
-- **Plurals are handled**, including `birches`, `paddies` and `shelves`. Write the singular.
+Chinese and Japanese pages cannot use these words by spelling. Naming them by meaning instead
+(under test in `tools/embedder-bench/meaning_naming.py`) favours basic words: the encoder lines up
+茶 with `tea` at 0.99 and 飞机 with `airplane` at 0.98, but 假山 with `rockery` at 0.31 and 居酒屋
+with `izakaya` at 0.43. A basic word that belongs to one scene is worth more there than a precise
+rare one, and a rare English word the encoder barely knows can match nonsense - `tee` matched 茶,
+`lama` matched 好久不见 - and is best left out.
 
 The check that catches a weak list: **each of the scene's two `examples` should contain at least
-one of its keywords or cues.** A passage written to be typical of the scene that names none of
-them means a real page will not either. `CatalogManifestContentTest` enforces this.
+one of its places or cues.** A passage written to be typical of the scene that names none of them
+means a real page will not either. `CatalogManifestContentTest` enforces this, along with at least
+one place word, five naming words, and no word in both `places` and `cues`.
 
 `prepare-images.py` seeds `keywords` for any scene that has none, from its name and the place
 nouns already in its description, and **never overwrites an existing list** - delete the key to
-have it reseeded. It never writes `cues` or `examples` at all. A seeded list is a starting point
-and usually wants the furniture moved into `cues` by hand.
+have it reseeded. It never writes `places`, `cues` or `examples`; those are authored.
 
 ## Example passages are how a page finds a scene
 
@@ -317,8 +336,10 @@ space station — and added imperial China, old Japan, the Odyssey's Greece, Rom
 Why each was chosen is in `docs/catalog-expansion-plan.md`; what is still missing, world by world,
 is in `CATALOG-MAP.md`.
 
-Also still missing: a forest at night, and a car interior at night. The bundled Beach is matched
-poorly until the bundled scenes get examples and keywords (see the plan).
+Scene ideas waiting for the next batch, and questions already answered with an existing scene, are
+kept in `IDEAS.md`. (A car at night, once listed here, turned out to be covered: a page in a moving
+car finds Highway at Night.) The bundled Beach is matched poorly until the bundled scenes get
+examples and keywords (see the plan).
 
 ## Writing descriptions
 
