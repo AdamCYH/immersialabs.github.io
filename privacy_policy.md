@@ -1,29 +1,43 @@
 # Privacy Policy
 
-**Effective Date:** March 1, 2026
+**Effective Date:** October 4, 2026
 
 Immersia Labs ("we," "us," or "our") built the Infinite Reading app as a Commercial app. This SERVICE is provided by Immersia Labs and is intended for use "as is."
 
-This page is used to inform users regarding our policies regarding the collection, use, and disclosure of Personal Information if anyone decides to use our Service.
+This page explains what Infinite Reading does with your information, on Android phones and tablets, on Android XR headsets, and on iPhone and iPad.
 
 ### Information Collection and Use
 
-Infinite Reading is designed to be a private, local spatial reading experience. **We do not collect, store, transmit, or share any of your personally identifiable information.** When you use Infinite Reading, your imported EPUB files, reading history, and preferences remain strictly locally on your Android XR device. We do not have servers that host or process your personal files or reading data.
+Infinite Reading is designed to be a private, local reading experience. **We do not collect, store, transmit, or share any of your personally identifiable information.** The books you import (EPUB and PDF files), your library, your reading positions and your preferences stay on your device. We do not have servers that host or process your personal files or reading data. The app has no accounts, no ads and no tracking.
 
-### Camera and Sensor Data (Hand Tracking & XR Environments)
+### Scenes Chosen on Your Device
 
-As an Android XR application, Infinite Reading utilizes your device's built-in spatial computing features, including hand tracking for gesture controls (e.g., air swipes to turn pages).
+To choose a scene that matches what you are reading, the app compares the text of the page you are on with its scene collection, using a model that runs entirely on your device. The text of your books never leaves your device.
 
-* This sensor and tracking data is processed entirely in real-time on your device by the Android OS.
-* Immersia Labs does not record, capture, or transmit any camera feeds, room meshes, or skeletal tracking data.
+### What the App Downloads
+
+The app downloads its scene collection (a list of scenes and their pictures) from public file hosts: GitHub (github.io and githubusercontent.com) and the jsDelivr content delivery network. These are ordinary downloads, like opening a web page: as with any request over the internet, the host can see your device's IP address. The requests carry nothing about you or your books, and the app uploads nothing.
+
+Links in the app, such as the one to Project Gutenberg, open in your browser; those websites have their own privacy policies.
+
+### Camera and Sensor Data (Android XR)
+
+On an Android XR headset, Infinite Reading uses the device's built-in spatial features, including hand tracking for gesture controls (for example, swiping in the air to turn pages) and the system's look-and-pinch input.
+
+* This sensor and tracking data is processed entirely in real time on your device by the operating system.
+* Immersia Labs does not record, capture, or transmit any camera feeds, room meshes, or hand-tracking data.
 
 ### Log Data and Analytics
 
-We want to inform you that whenever you use our Service, in the case of an error or crash in the app, we may receive standard, anonymized crash reports provided by Google Play Services (Log Data). This Log Data may include information such as your device model, operating system version, the configuration of the app when utilizing our Service, and the time and date of the crash. This data contains no personally identifiable information and is used exclusively to identify bugs and improve the stability of the app.
+If the app crashes, we may receive standard, anonymized crash reports: from Google Play on Android, and from Apple on iPhone and iPad if you have chosen to share analytics with app developers. These reports may include information such as your device model, operating system version, the app's configuration and the time and date of the crash. They contain no personally identifiable information and are used only to find and fix bugs.
 
 ### Third-Party Services
 
-The app does not use any third-party services that may collect information used to identify you, other than the standard Google Play Services required for app distribution and basic crash reporting on the Android ecosystem.
+The app does not use any third-party services that collect information to identify you. Apart from the file hosts above, it relies only on the app stores, Google Play and the Apple App Store, for distribution and crash reporting.
+
+### Children's Privacy
+
+The app does not collect personal information from anyone, including children under 13.
 
 ### Changes to This Privacy Policy
 
@@ -31,5 +45,4 @@ We may update our Privacy Policy from time to time. Thus, you are advised to rev
 
 ### Contact Us
 
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at **support@immersialabs.com]**.
-
+If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at **support@immersialabs.com**.
