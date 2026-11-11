@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** October 4, 2026
+**Effective Date:** November 10, 2026
 
 Immersia Labs ("we," "us," or "our") built the Infinite Reading app as a Commercial app. This SERVICE is provided by Immersia Labs and is intended for use "as is."
 
@@ -8,11 +8,11 @@ This page explains what Infinite Reading does with your information, on Android 
 
 ### Information Collection and Use
 
-Infinite Reading is designed to be a private, local reading experience. **We do not collect, store, transmit, or share any of your personally identifiable information.** The books you import (EPUB and PDF files), your library, your reading positions and your preferences stay on your device. We do not have servers that host or process your personal files or reading data. The app has no accounts, no ads and no tracking.
+Infinite Reading is designed to be a private, local reading experience. **We do not collect, store, transmit, or share any of your personally identifiable information.** The books you import (EPUB and PDF files), your library, your reading positions and your preferences stay on your device and are never sent to us. If you back up your phone or tablet, they are included in your own backup (with Google on Android, or with iCloud on iPhone and iPad), which we cannot see. We do not have servers that host or process your personal files or reading data. The app has no accounts, no ads and no tracking.
 
 ### Scenes Chosen on Your Device
 
-To choose a scene that matches what you are reading, the app compares the text of the page you are on with its scene collection, using a model that runs entirely on your device. The text of your books never leaves your device.
+To choose a scene that matches what you are reading, the app compares the text of the page you are on with its scene collection, using a model that runs entirely on your device. No text from your books is sent anywhere to choose a scene.
 
 ### What the App Downloads
 
